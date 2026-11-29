@@ -1,111 +1,111 @@
 {
-  "generated_at": "2026-11-28T18:43:47.824Z",
+  "generated_at": "2026-11-29T00:05:10.561Z",
   "total": 15,
   "items": [
+    {
+      "id": "a9eda36b6ed72cfe14cb9d158ec9781e8c15a977110036d5daa9877ce778a56b",
+      "title": "CoinMarketCalEigenCloud (prev. EigenLayer): Unlocks About 3.6% of Circulating EIGEN - Feb 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:ad6707492094b:0-eigencloud-prev-eigenlayer-unlocks-about-3-6-of-circulating-eigen-feb-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-11-29T00:05:10.557Z"
+    },
+    {
+      "id": "f051b250d90860092154706e4b9653b4bc87805fcf1ee9a89af872c3e8cca258",
+      "title": "CoinMarketCalEigenCloud (prev. EigenLayer): Unlocks at least 36.82 million EIGEN - Jan 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:5a136c702094b:0-eigencloud-prev-eigenlayer-unlocks-at-least-36-82-million-eigen-jan-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-11-29T00:05:10.558Z"
+    },
+    {
+      "id": "01d1a0f2b14e3aed4fc3357a7627019d579ad745bcf4762f10b34c12618c806b",
+      "title": "CoinMarketCalUltima: SMART Blockchain halves daily ULTIMA distribution - 16 Jan 2027 to 18 Jan 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:57379321c094b:0-ultima-smart-blockchain-halves-daily-ultima-distribution-16-jan-2027-to-18-jan-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-11-29T00:05:10.558Z"
+    },
+    {
+      "id": "c5485509caa64cd5acfc21ba59fecfd7676ef6da3bfbb442097f4160d312ea0d",
+      "title": "U.TodayZcash 4200% Price Rally Faces Reality Check as November Selloff Erases Major Gains",
+      "url": "https://www.tradingview.com/news/u_today:0367d638f094b:0-zcash-4200-price-rally-faces-reality-check-as-november-selloff-erases-major-gains/",
+      "source": "tradingview",
+      "scraped_at": "2026-11-29T00:05:10.558Z"
+    },
+    {
+      "id": "a8638d21bdc7da220b854fd46682d540326fad97f04fbe6b560aaab47ff9caa4",
+      "title": "The BlockRussian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+      "url": "https://www.tradingview.com/news/the_block:8adadee41094b:0-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft/",
+      "source": "tradingview",
+      "scraped_at": "2026-11-29T00:05:10.558Z"
+    },
+    {
+      "id": "877bc8be9e36454605f4b7ae49e94e3bc4ffe50c17f2549d67294e5db7c0d99f",
+      "title": "CoinMarketCalUltima: Ultima Chain halves daily ULTIMA distribution for the fourth time - 06 Jan 2027 to 07 Jan 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:35a19ea9b094b:0-ultima-ultima-chain-halves-daily-ultima-distribution-for-the-fourth-time-06-jan-2027-to-07-jan-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-11-29T00:05:10.558Z"
+    },
+    {
+      "id": "e3c753191df20d53c246f6f0074a83d9ff44a1616eba47761b030892fcf053b6",
+      "title": "CoinMarketCalBitway: Begins spot trading on Bithumb - 28 Nov 2026",
+      "url": "https://www.tradingview.com/news/coinmarketcal:9d28a4860094b:0-bitway-begins-spot-trading-on-bithumb-28-nov-2026/",
+      "source": "tradingview",
+      "scraped_at": "2026-11-29T00:05:10.558Z"
+    },
+    {
+      "id": "3d8e7844c54b200982010dc2c8aaa72aa2561e6975fda0fe15dcb0b0ef8dc702",
+      "title": "CoinMarketCalSoSoValue: Token unlock releases at least 19.31 million SOSO - Jul 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:68c51d7b8094b:0-sosovalue-token-unlock-releases-at-least-19-31-million-soso-jul-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-11-29T00:05:10.558Z"
+    },
+    {
+      "id": "6bf013e97fadd468071c02c880b8d579b1335a7aa57d3908e422a68420476419",
+      "title": "The BlockWLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "url": "https://www.tradingview.com/news/the_block:d3c05a9cc094b:0-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto/",
+      "source": "tradingview",
+      "scraped_at": "2026-11-29T00:05:10.558Z"
+    },
+    {
+      "id": "e5d57637b7cf6b7c81e7b89f052a92da0c733b5e4ef0b519da0a28075b5cec02",
+      "title": "BenzingaPaul Graham Rejects ‘Fashionable Ideas’ and Chases Uncrowded Opportunities: Early Coinbase Founder Says ‘Avoiding Crowds Is a Very Good Heuristic’",
+      "url": "https://www.tradingview.com/news/benzinga:5916aa772094b:0-paul-graham-rejects-fashionable-ideas-and-chases-uncrowded-opportunities-early-coinbase-founder-says-avoiding-crowds-is-a-very-good-heuristic/",
+      "source": "tradingview",
+      "scraped_at": "2026-11-29T00:05:10.558Z"
+    },
     {
       "id": "9b74a9e913ac30984026e0853fba2ba79298fbbe504d078823713ba61c52e162",
       "title": "Crypto BriefingMore Americans own Bitcoin than ETFs, says Bloomberg's Eric Balchunas",
       "url": "https://www.tradingview.com/news/cryptobriefing:718cb28ff094b:0-more-americans-own-bitcoin-than-etfs-says-bloomberg-s-eric-balchunas/",
       "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
+      "scraped_at": "2026-11-29T00:05:10.558Z"
     },
     {
       "id": "64347a9bb2593ee3d463c82a3fa9ed83192e2040df64edf6a3409afa37bfb75c",
       "title": "Crypto BriefingStacks lets institutions earn yield on Bitcoin without moving it off layer 1",
       "url": "https://www.tradingview.com/news/cryptobriefing:6e7f04210094b:0-stacks-lets-institutions-earn-yield-on-bitcoin-without-moving-it-off-layer-1/",
       "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
+      "scraped_at": "2026-11-29T00:05:10.558Z"
     },
     {
       "id": "b066dee43efb95ce88b6575c3fc261d06131e9472d1c29fd72e38d01bceeefbc",
       "title": "CoinMarketCalSoSoValue: SOSO supply unlock covers at least 19.31 million tokens - Jun 2027",
       "url": "https://www.tradingview.com/news/coinmarketcal:d42973960094b:0-sosovalue-soso-supply-unlock-covers-at-least-19-31-million-tokens-jun-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
+      "scraped_at": "2026-11-29T00:05:10.558Z"
     },
     {
       "id": "412af107e34a5007065896dcf62314fa3e0f6ae522dc6b0e6106a779a9cd9857",
       "title": "CoinMarketCalSoSoValue: Unlocks at least 19.31 million SOSO - May 2027",
       "url": "https://www.tradingview.com/news/coinmarketcal:d6193f2aa094b:0-sosovalue-unlocks-at-least-19-31-million-soso-may-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
+      "scraped_at": "2026-11-29T00:05:10.558Z"
     },
     {
       "id": "de54a7be1b889a759dae0ec71b24eb6636e0a6c8f9706f47edfdfb4ac46b42b5",
       "title": "CoinMarketCalSoSoValue: SOSO Supply Unlock Releases at Least 19.31 Million Tokens - Apr 2027",
       "url": "https://www.tradingview.com/news/coinmarketcal:2b7384b70094b:0-sosovalue-soso-supply-unlock-releases-at-least-19-31-million-tokens-apr-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
-    },
-    {
-      "id": "fe3c500a5f5b85452ef64fc6c3ae5777660ef07975e9c39a124d835e61ea3b71",
-      "title": "ReutersTrump-backed World Liberty crypto token falls around 50% overnight",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47904G:0-trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
-      "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
-    },
-    {
-      "id": "2fb8dddf5235e6b1197e57c0157e9df91569446d2482d858f6d2daf4310597b0",
-      "title": "Brave New CoinSign up to read this news",
-      "url": "https://www.tradingview.com/news/bravenewcoin:a8e6c2c85094b:0/",
-      "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
-    },
-    {
-      "id": "d60df8dc559faec434ef74daac46800bc83b0bc66d7be2921575c7836f9663b7",
-      "title": "U.Today'Huge for XRP': XRPL Exec Signals Utility Shift as Two Features Near Launch",
-      "url": "https://www.tradingview.com/news/u_today:f5189a2b3094b:0-huge-for-xrp-xrpl-exec-signals-utility-shift-as-two-features-near-launch/",
-      "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
-    },
-    {
-      "id": "c5f92abc61a768cfd220ce71604cac40e32ac140f3fbdae84570330e038a4a20",
-      "title": "U.TodayOver $1 Billion in 24 Hours: XRP Ledger Leads Tokenized Fund Market Growth",
-      "url": "https://www.tradingview.com/news/u_today:9a1de7c80094b:0-over-1-billion-in-24-hours-xrp-ledger-leads-tokenized-fund-market-growth/",
-      "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
-    },
-    {
-      "id": "22dd3b898121b2bbd8501d3d30540bff4d6173c50bfc54153d2c2fddaaf23dea",
-      "title": "The BlockCZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
-      "url": "https://www.tradingview.com/news/the_block:2eb926d00094b:0-cz-says-netflix-s-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers/",
-      "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
-    },
-    {
-      "id": "127c8a6a8bbd748fa2df98743ea5558c659f26123f7ec4a4f2fd443b513195a2",
-      "title": "Seeking AlphaBrazilian stocks, Visa, Mastercard, Chaince Digital among gainers: week's financials wrap",
-      "url": "https://www.tradingview.com/news/seekingalpha:ed0fd888f094b:0-brazilian-stocks-visa-mastercard-chaince-digital-among-gainers-week-s-financials-wrap/",
-      "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
-    },
-    {
-      "id": "df6caedcffff97cb50be781413785b6aad791a7642778e5cd3937a81eb826e99",
-      "title": "CoinMarketCalSoSoValue: Supply unlock releases at least 19.31 million SOSO - Mar 2027",
-      "url": "https://www.tradingview.com/news/coinmarketcal:124f5d24a094b:0-sosovalue-supply-unlock-releases-at-least-19-31-million-soso-mar-2027/",
-      "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
-    },
-    {
-      "id": "aa193ad7de47f44b1a8e3ab92f551b6784d57c0fe507ccac5cc1907e2c459416",
-      "title": "CoinMarketCalSoSoValue: At least 19.31 million SOSO unlock for investors and the team - Feb 2027",
-      "url": "https://www.tradingview.com/news/coinmarketcal:8e98f569f094b:0-sosovalue-at-least-19-31-million-soso-unlock-for-investors-and-the-team-feb-2027/",
-      "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
-    },
-    {
-      "id": "db3b0d494d9eb3dbbe73fb655f191e83e45b10d416b8e844943d5d92ae3e0a08",
-      "title": "CoinMarketCalSoSoValue: Unlocks at Least 19.31 Million SOSO - Jan 2027",
-      "url": "https://www.tradingview.com/news/coinmarketcal:0ba8e59a0094b:0-sosovalue-unlocks-at-least-19-31-million-soso-jan-2027/",
-      "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
-    },
-    {
-      "id": "e07b7a66ab05203827e84d1f9c6236a55224ed4ab13b5bb734281d3f5d65d442",
-      "title": "U.TodayXRP NFT Platform Hit by Security Exploit, Key Wallet Disclosure Made",
-      "url": "https://www.tradingview.com/news/u_today:f82d8d108094b:0-xrp-nft-platform-hit-by-security-exploit-key-wallet-disclosure-made/",
-      "source": "tradingview",
-      "scraped_at": "2026-11-28T18:43:47.822Z"
+      "scraped_at": "2026-11-29T00:05:10.558Z"
     }
   ]
 }
