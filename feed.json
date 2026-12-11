@@ -1,118 +1,111 @@
 {
-  "generated_at": "2026-12-11T04:46:47.704Z",
-  "total": 16,
+  "generated_at": "2026-12-11T21:48:55.257Z",
+  "total": 15,
   "items": [
     {
-      "id": "cb66466109f17267f68f74252e98950146962bd75ab22050f86d6842ec6ef31b",
-      "title": "Dow Jones NewswiresTechnical Signals Flash Bearish Warnings for Crypto — Market Talk",
-      "url": "https://www.tradingview.com/news/DJN_DN20261210011632:0-technical-signals-flash-bearish-warnings-for-crypto-market-talk/",
+      "id": "12009a78982f09fe9496af655988efaf91ba82fa94f9b37651f94c16b40c1f0a",
+      "title": "ReutersOsc Reaches Settlement Relating To Prediction-Market Platform, Polymarket",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M14O:0-osc-reaches-settlement-relating-to-prediction-market-platform-polymarket/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.701Z"
+      "scraped_at": "2026-12-11T21:48:55.205Z"
     },
     {
-      "id": "660aa3e851526a8beab69d5460420cecbebf67480e9614836372f8cbfa9dcb56",
-      "title": "BenzingaBenjamin Netanyahu to Get Pardon? Crypto Punters Weigh Odds after Israel’s Longest-Serving Prime Minister Loses Power",
-      "url": "https://www.tradingview.com/news/benzinga:8ab17c9cc094b:0-benjamin-netanyahu-to-get-pardon-crypto-punters-weigh-odds-after-israel-s-longest-serving-prime-minister-loses-power/",
+      "id": "0f6306e13a38a4e29c94f962724fe51435e0273ced89818eb456fe811308d7b9",
+      "title": "CointelegraphMesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "url": "https://www.tradingview.com/news/cointelegraph:b6021a82d094b:0-mesh-expands-into-brazil-with-aurex-acquisition-tapping-pix-payment-network/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.701Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "54537b82d62edef19820402399c1bae4f5d9edb7049de232a30bdb64a09c98bc",
-      "title": "The BlockBitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
-      "url": "https://www.tradingview.com/news/the_block:1afbad737094b:0-bitcoin-developer-issues-urgent-security-warning-on-older-ledger-devices-involving-taproot-keys/",
+      "id": "b8878e230680b92768040147a0484cc65333b0ca70d1b10e5a00d204da326395",
+      "title": "CoinMarketCalThe Graph: Plans broader rollout of Direct Indexer Payments - Jan 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:10d7f0ac9094b:0-the-graph-plans-broader-rollout-of-direct-indexer-payments-jan-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.701Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "82b96048e374cf2fe5fbed9ec97e8c202fa04afc2a0b5ec6306fae0aba78fce7",
-      "title": "NewsBTCCoinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight",
-      "url": "https://www.tradingview.com/news/newsbtc:95a220fff094b:0-coinbase-claims-major-legal-victory-in-3-year-crypto-staking-fight/",
+      "id": "1e0ddaff21428dc51efcfe5db9913be6227ecfbe27b0b09760ff48deb8e1cfd8",
+      "title": "CoinMarketCalUSD.AI: Compute IQ launches a 100-point model for GPU-backed loans - 11 Dec 2026",
+      "url": "https://www.tradingview.com/news/coinmarketcal:c28932320094b:0-usd-ai-compute-iq-launches-a-100-point-model-for-gpu-backed-loans-11-dec-2026/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.701Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "0bb0bcad3f53a5bb3a9f76221c75f74b5e14f2fd6c79787099247b973274f637",
-      "title": "CoinMarketCalAlgorand: Plans to introduce native ML-DSA accounts - Q1 2027",
-      "url": "https://www.tradingview.com/news/coinmarketcal:e9883145d094b:0-algorand-plans-to-introduce-native-ml-dsa-accounts-q1-2027/",
+      "id": "eca7e1ffa1d2f6283e4a2a2bbb1c84eb60b049ff8cefe0d4cffe5b3e624ea853",
+      "title": "CoinMarketCalMina Protocol: Quantum Resistance Upgrade adds protection for funds at rest - Feb 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:46efc8e51094b:0-mina-protocol-quantum-resistance-upgrade-adds-protection-for-funds-at-rest-feb-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.701Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "c4efdb90e052e13b2e0cc9c938cc682f66e96d5a3872ba8d651b5871e3652d36",
-      "title": "CoinMarketCalEthena: Ethena Pay opens in-app ENA locking for card upgrades - 17 Dec 2026",
-      "url": "https://www.tradingview.com/news/coinmarketcal:8ec2179c5094b:0-ethena-ethena-pay-opens-in-app-ena-locking-for-card-upgrades-17-dec-2026/",
+      "id": "41c2c5f802b7af045da1af64290eb5373926f8ed72848b8ff5e069f426aacb12",
+      "title": "The BlockFed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+      "url": "https://www.tradingview.com/news/the_block:1780cf8c1094b:0-fed-s-waller-says-defi-crypto-bros-can-t-escape-the-need-for-trust/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.701Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "cdeca0216c5851e0df241f2200902ecc914b70ba44aa8e621b82dd6ca29ff90d",
-      "title": "RCoinMarketCalRE: Supply unlock releases at least 16.71 million tokens - 18 Dec 2026",
-      "url": "https://www.tradingview.com/news/coinmarketcal:d3833e351094b:0-re-supply-unlock-releases-at-least-16-71-million-tokens-18-dec-2026/",
+      "id": "9d3c087410474af1abefdb191050f85f13726fae65f05a66f5c2e90750a5ccde",
+      "title": "Crypto BriefingHashcover proposal offers Bitcoin optional quantum-safe signatures",
+      "url": "https://www.tradingview.com/news/cryptobriefing:6d7511164094b:0-hashcover-proposal-offers-bitcoin-optional-quantum-safe-signatures/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.701Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "0a49ebb45e0665bc8b0902257f4b4eea22b0d44a7b10f74e8f86eb8cf57dfd99",
-      "title": "NewsBTCBitcoin Transfers to Binance Reveal Where Traders Turn During a Crash",
-      "url": "https://www.tradingview.com/news/newsbtc:e5548f837094b:0-bitcoin-transfers-to-binance-reveal-where-traders-turn-during-a-crash/",
+      "id": "8793d24385a2a0d64e620c9cc5c5280cef9e9122356331ab21c9e95b1b6c238e",
+      "title": "BenzingaWill Bitcoin Retest $40,000? 2018 Bear Market Echoes Say 'Maybe'",
+      "url": "https://www.tradingview.com/news/benzinga:7ef07e463094b:0-will-bitcoin-retest-40-000-2018-bear-market-echoes-say-maybe/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.701Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "e0f5ab92b6c4073d79f36260c389dbc98051d93dfdfc2aae1f927674fb2bafca",
-      "title": "CointelegraphTezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-      "url": "https://www.tradingview.com/news/cointelegraph:ad515daaf094b:0-tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade/",
+      "id": "398a036c1a500118d273b7ea1768aea7868d1698076f33a8b87f7eaeb8731078",
+      "title": "BeincryptoInverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call",
+      "url": "https://www.tradingview.com/news/beincrypto:c896f9a9e094b:0-inverse-cramer-strikes-again-bitcoin-traders-fear-the-worst-after-his-buy-call/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.701Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "6893bcbbb4e289dee2872ddaa31beecc8b1955a09b8e559a0b5ef6b002012f0a",
-      "title": "Dow Jones NewswiresAsian Markets Slide as Tech Selloff, Fed Concerns Weigh",
-      "url": "https://www.tradingview.com/news/DJN_DN20261210011505:0-asian-markets-slide-as-tech-selloff-fed-concerns-weigh/",
+      "id": "5b2a823519b19ef99058d998308631fcb5ec7d00ade601915984141a331f9918",
+      "title": "CointelegraphLedger finds 7 more apps affected by private key vulnerability",
+      "url": "https://www.tradingview.com/news/cointelegraph:65684cc50094b:0-ledger-finds-7-more-apps-affected-by-private-key-vulnerability/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.702Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "2e73fc35be0370a5b19d0b228cd49f636b794c990c6ceefd32bcc0c5d443adce",
-      "title": "BenzingaBitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000",
-      "url": "https://www.tradingview.com/news/benzinga:43eed105e094b:0-bitcoin-ethereum-xrp-dogecoin-drop-heavily-top-analyst-maps-out-worst-case-scenario-where-btc-crashes-to-27-000/",
+      "id": "98d85217a34b7768a463ba4ef447bc7f2294628c4cee2f8e0fd235c1de6e7a14",
+      "title": "Crypto BriefingBitGo CEO says Bitcoin would recover quickly if Satoshi's coins were hacked",
+      "url": "https://www.tradingview.com/news/cryptobriefing:459ee6137094b:0-bitgo-ceo-says-bitcoin-would-recover-quickly-if-satoshi-s-coins-were-hacked/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.702Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "9a57ce99e9eb48077fc2e1d05ac960360626e30f541bb3de5dfc8b00092b3880",
-      "title": "CNBC TV18Read this article with upgraded plans",
-      "url": "https://www.tradingview.com/news/cnbctv:04c4faebd094b:0/",
+      "id": "884fd143f4b41f6688c3e90e84a525658063d5aecd3b5d3cc707bf1d17b58204",
+      "title": "The BlockBitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+      "url": "https://www.tradingview.com/news/the_block:85fbf6f65094b:0-bitcoin-would-recover-pretty-fast-if-hackers-stole-and-dumped-satoshi-s-coins-bitgo-ceo-says/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.702Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "7d53a0254aa788af8a0a9108316c86aaf0c06e35155ca809dce2b0fb52160f17",
-      "title": "CointelegraphTriple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-      "url": "https://www.tradingview.com/news/cointelegraph:246bec356094b:0-triple-leveraged-bitcoin-etf-sheds-16-5-on-first-day-of-trading/",
+      "id": "1033873a934c61494bf14d1630495a623f0d3770085ef63fffebd538be7d051b",
+      "title": "Crypto BriefingArkham now tags Bitcoin addresses that may be vulnerable to quantum attacks",
+      "url": "https://www.tradingview.com/news/cryptobriefing:3cf4df0bf094b:0-arkham-now-tags-bitcoin-addresses-that-may-be-vulnerable-to-quantum-attacks/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.702Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "0d1ae9f565424d3bb87309c9f21af0e64dfd922690b619db2c41ed3967d745fc",
-      "title": "CointelegraphLedger users warned of potential Bitcoin Taproot security flaw",
-      "url": "https://www.tradingview.com/news/cointelegraph:a1670f3ba094b:0-ledger-users-warned-of-potential-bitcoin-taproot-security-flaw/",
+      "id": "e8121563520c7a69bde3e3df2ba64c53820da6702b02cc444e2504f1b94ffd59",
+      "title": "U.TodayXRP Community Indignant Over BlackRock Snub",
+      "url": "https://www.tradingview.com/news/u_today:1e432732f094b:0-xrp-community-indignant-over-blackrock-snub/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.702Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     },
     {
-      "id": "6539f6605db24518e2104b1425893054c3b6072c064e5906ef51451d5ab9e895",
-      "title": "BloomingbitBitcoin Slides Back Below $47,000 as Fed Tightening Fears Deepen",
-      "url": "https://www.tradingview.com/news/bloomingbit:ed80e13a7094b:0-bitcoin-slides-back-below-47-000-as-fed-tightening-fears-deepen/",
+      "id": "5afb8743bb21994f1272f2071b5055637806e6eff0590766a3b5410eca91fe70",
+      "title": "CoinpediaZcash Price Analysis: Can ZEC Hold $675 as Selling Pressure Builds?",
+      "url": "https://www.tradingview.com/news/coinpedia:064f62de5094b:0-zcash-price-analysis-can-zec-hold-675-as-selling-pressure-builds/",
       "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.702Z"
-    },
-    {
-      "id": "75f16aa1832c6fa84982797ba1f7a740d92016e7af23153b4452ee3e33c3924d",
-      "title": "Crypto BriefingAdam Back warns rushing Bitcoin's post-quantum upgrade could create security vulnerabilities",
-      "url": "https://www.tradingview.com/news/cryptobriefing:579a2f0e2094b:0-adam-back-warns-rushing-bitcoin-s-post-quantum-upgrade-could-create-security-vulnerabilities/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-11T04:46:47.702Z"
+      "scraped_at": "2026-12-11T21:48:55.206Z"
     }
   ]
 }
