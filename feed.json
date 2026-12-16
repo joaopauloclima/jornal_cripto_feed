@@ -1,111 +1,118 @@
 {
-  "generated_at": "2026-12-16T13:45:49.148Z",
-  "total": 15,
+  "generated_at": "2026-12-16T22:07:12.585Z",
+  "total": 16,
   "items": [
     {
-      "id": "68e7d5ad1e241a71092e8783b6b48dbec1b1a7120243c811ad2a2af61f89b4af",
-      "title": "Dow Jones NewswiresU.S. Futures Rebound as Investor Sentiment Remains Mixed — Update",
-      "url": "https://www.tradingview.com/news/DJN_DN20261216004131:0-u-s-futures-rebound-as-investor-sentiment-remains-mixed-update/",
+      "id": "fc0d914970dd51808b779c385239256df6ce0f71807ecb00955198f7b68b74ae",
+      "title": "Dow Jones NewswiresU.S. Stocks Rise After Tech Deals Ease AI Fears — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216008427:0-u-s-stocks-rise-after-tech-deals-ease-ai-fears-update/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "8edbf3c96dbb8bf36c2f5c970e69d25f610d82a707ba5df962d06a2c3fb67b25",
-      "title": "Dow Jones NewswiresBitcoin Tumbles Below $44,000 as Rate-Hike Bets Fuel Selloff — Update",
-      "url": "https://www.tradingview.com/news/DJN_DN20261216004063:0-bitcoin-tumbles-below-44-000-as-rate-hike-bets-fuel-selloff-update/",
+      "id": "e47e3690590cf736b940b73df7b9a62a57994a2638803493f8dae445acd4dc1f",
+      "title": "Crypto BriefingKalshi traders put 46% odds on Bitcoin hitting $25,000 before $100,000",
+      "url": "https://www.tradingview.com/news/cryptobriefing:27fadb528094b:0-kalshi-traders-put-46-odds-on-bitcoin-hitting-25-000-before-100-000/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "646cc8a6212ae3b3c74091bac8fc9d3bcc286550b5cf191f09cfb4a537250064",
-      "title": "NewsBTCXRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
-      "url": "https://www.tradingview.com/news/newsbtc:3895f2045094b:0-xrp-whale-deposits-nearly-vanish-on-upbit-6-46-billion-xrp-still-on-the-exchange/",
+      "id": "c69ec0f453a8f2a1f4fb47a7c20a3901a6a7de27a2739e564cc2e8308b9d1cfc",
+      "title": "Crypto BriefingBiT Global moves over 115,000 WBTC reserve Bitcoin to new addresses using BitGo quantum risk tools",
+      "url": "https://www.tradingview.com/news/cryptobriefing:db2e53a9e094b:0-bit-global-moves-over-115-000-wbtc-reserve-bitcoin-to-new-addresses-using-bitgo-quantum-risk-tools/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "2f8080f51457749bb10713682281688cba01b94eec9510382b805070bc8ee5d8",
-      "title": "CointelegraphEthereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "url": "https://www.tradingview.com/news/cointelegraph:194190795094b:0-ethereum-staking-holds-up-despite-1-5m-eth-exit-queue-figment/",
+      "id": "d90d09731fef4009dbe1b7b786ce94dda622a0dda2526f792ac3512ef1179d7e",
+      "title": "BusinessWireBitGo’s Quantum Risk Tools Power Over 115,000 BTC Migration of WBTC Reserves by BiT Global",
+      "url": "https://www.tradingview.com/news/business_wire:446faf7180d6b:0-bitgo-s-quantum-risk-tools-power-over-115-000-btc-migration-of-wbtc-reserves-by-bit-global/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "d16110774e7d8d11c51e6b5bb111d018780894218f15240d283afe906623fd00",
-      "title": "Crypto BriefingBinance's European wind-down may have triggered $1–2B in crypto sales, analyst Matthew Sigel estimates",
-      "url": "https://www.tradingview.com/news/cryptobriefing:ebf969b4e094b:0-binance-s-european-wind-down-may-have-triggered-1-2b-in-crypto-sales-analyst-matthew-sigel-estimates/",
+      "id": "cb427ba6deb03e61595571916f2a9d23645bbdd359b9108e3080db36a8e38c30",
+      "title": "Dow Jones NewswiresLivestock Drops as USD Strengthens — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216007828:0-livestock-drops-as-usd-strengthens-market-talk/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "050db6ad4bd50c8a63b0d2786fbd37599555f9380c1b7f97d31758a109914c1e",
-      "title": "CoindarYield Guild Games to Host EVE Frontier Game Night",
-      "url": "https://www.tradingview.com/news/coindar:7ff991aae094b:0-yield-guild-games-to-host-eve-frontier-game-night/",
+      "id": "812c1affda68416f451e4a42b83dd8767511612ce5ca64c66b941c1e5df6ad63",
+      "title": "Dow Jones NewswiresBitcoin Tumbles Below $44,000 as Rate-Hike Bets Fuel Selloff — 2nd Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216007657:0-bitcoin-tumbles-below-44-000-as-rate-hike-bets-fuel-selloff-2nd-update/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "3a6f47e79651cd8446e42fd1510c5257236e16ab839767af0eb058c69490c0a9",
-      "title": "CoindarSteem to Close January–February 2027 Curator Applications on December 24",
-      "url": "https://www.tradingview.com/news/coindar:6cbd7f921094b:0-steem-to-close-january-february-2027-curator-applications-on-december-24/",
+      "id": "fb634deaa950d97e40786745cf8c010ea3aba75c897c477ea95734142af0f66f",
+      "title": "CoinMarketCalCollector Crypt: Partners with Coinbase to bring trading cards to its app - 16 Dec 2026",
+      "url": "https://www.tradingview.com/news/coinmarketcal:1b6b269ab094b:0-collector-crypt-partners-with-coinbase-to-bring-trading-cards-to-its-app-16-dec-2026/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "53c6eeb07ff99be6147608a34d6bc180cfbe37755920af8fd568164647ef67a0",
-      "title": "CointelegraphAI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "url": "https://www.tradingview.com/news/cointelegraph:59ce927db094b:0-ai-paper-claims-cryptographic-advance-poses-no-immediate-bitcoin-threat/",
+      "id": "cbe62a5ad1bb8b61763efb0dbacef08921528e33f3e44c68d5394161c00f4284",
+      "title": "Brave New CoinSign up to read this news",
+      "url": "https://www.tradingview.com/news/bravenewcoin:4c75cd15e094b:0/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "6564a44fc76efce9936520d8699b379f5720632e0e0eee1a47a45bd644e8d94a",
-      "title": "CoindarOasis to Hold a Discord Quiz",
-      "url": "https://www.tradingview.com/news/coindar:608493c4e094b:0-oasis-to-hold-a-discord-quiz/",
+      "id": "eec9359a85c74e09b2290b45b8e9f9edd825e5b2deae96455b54304249af96bd",
+      "title": "CoinMarketCalOpenLedger: HeyOpen launches with over 100 AI models - 16 Dec 2026",
+      "url": "https://www.tradingview.com/news/coinmarketcal:be0bde71c094b:0-openledger-heyopen-launches-with-over-100-ai-models-16-dec-2026/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "2d1d1542b43e796074927fd0daf2e0bee378fe7b7b863853f150e2a7a99992d9",
-      "title": "CoindarJUST Was Integrated with Metamask",
-      "url": "https://www.tradingview.com/news/coindar:9eebec168094b:0-just-was-integrated-with-metamask/",
+      "id": "690c1fafbc8e7cd272eafcb5c33f38b7dd5428be61825d5d398fb7f9c2e35672",
+      "title": "CoinMarketCalIoTeX: Post-quantum mainnet upgrade introduces hash-based block signing - By 27 Mar 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:7d358e8dc094b:0-iotex-post-quantum-mainnet-upgrade-introduces-hash-based-block-signing-by-27-mar-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "f267ca1234ac53de03c9ea842808970d53efc5df2ebddae7158add0762c805f1",
-      "title": "CoindarAxie Infinity to Conduct Scheduled Maintenance on December 23",
-      "url": "https://www.tradingview.com/news/coindar:0d69a562f094b:0-axie-infinity-to-conduct-scheduled-maintenance-on-december-23/",
+      "id": "9130362b748c0c061363db19950db2aea28caf36d2acddf130fd03de6b6d2012",
+      "title": "Seeking AlphaEthereum High Income ETF declares monthly distribution of $0.4428",
+      "url": "https://www.tradingview.com/news/seekingalpha:f193914ea094b:0-ethereum-high-income-etf-declares-monthly-distribution-of-0-4428/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "2a66a97538cf6eaaad0a923506dde682981f934304871907cc840606935462a2",
-      "title": "The BlockCoinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
-      "url": "https://www.tradingview.com/news/the_block:f15937dbc094b:0-coinbase-launches-tokens-tracking-blackrock-s-ibit-and-10-other-ishares-etfs-on-base/",
+      "id": "ebfb0bc905c6a01d25d1b215fd7dc3ca1519d2e68e3ff07f2b2d8594c2e152a6",
+      "title": "Seeking AlphaBitcoin High Income ETF declares monthly distribution of $0.3878",
+      "url": "https://www.tradingview.com/news/seekingalpha:bc9a72823094b:0-bitcoin-high-income-etf-declares-monthly-distribution-of-0-3878/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "e2e7479619c6c4e8690fee8baa0c4a9f3c5898bc4054d5749e2205744ddb14f2",
-      "title": "Dow Jones NewswiresOne Thing I'm Watching: Share of Bitcoin Supply Held at a Loss — WSJ",
-      "url": "https://www.tradingview.com/news/DJN_DN20261216003368:0-one-thing-i-m-watching-share-of-bitcoin-supply-held-at-a-loss-wsj/",
+      "id": "6149a1ba52b5fcea7ab3c9e258ba2f527be33d895d9ffd398d7837d0b855dc6c",
+      "title": "Crypto BriefingGalaxy Research says 23,100 BTC moved after more than 15 years of dormancy",
+      "url": "https://www.tradingview.com/news/cryptobriefing:17c7f6d4a094b:0-galaxy-research-says-23-100-btc-moved-after-more-than-15-years-of-dormancy/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "b2c5fca6359a1c6581fa88d22b8be0d4d56b3ecf0989f9efad46408e2b88aca2",
-      "title": "U.TodayShiba Inu Onchain Holders Reclaim 1.7 Million Milestone",
-      "url": "https://www.tradingview.com/news/u_today:b812c110d094b:0-shiba-inu-onchain-holders-reclaim-1-7-million-milestone/",
+      "id": "903df53e5c3c84d43b0892c1caf13ec0432859a5dd6a5668bc83853b2050b092",
+      "title": "Crypto BriefingDrift Foundation says recovery efforts will continue despite Velocity shutdown",
+      "url": "https://www.tradingview.com/news/cryptobriefing:ac1c09375094b:0-drift-foundation-says-recovery-efforts-will-continue-despite-velocity-shutdown/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     },
     {
-      "id": "43ae62ad1608eabcbcc2b3d6c92725f18ca7838106558ddfb33f85f5d15f48ef",
-      "title": "Crypto BriefingBitcoin whales added 45,931 BTC in five days near $44,000, analyst says",
-      "url": "https://www.tradingview.com/news/cryptobriefing:35e4c8e7f094b:0-bitcoin-whales-added-45-931-btc-in-five-days-near-44-000-analyst-says/",
+      "id": "7b4b13176b228780cbcdb37e6d9679c35646c16d12546996273d03fc5f5f73b5",
+      "title": "CointelegraphDrift Foundation says recovery efforts will continue despite Velocity closure",
+      "url": "https://www.tradingview.com/news/cointelegraph:6eaa0bb5b094b:0-drift-foundation-says-recovery-efforts-will-continue-despite-velocity-closure/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T13:45:49.144Z"
+      "scraped_at": "2026-12-16T22:07:12.583Z"
+    },
+    {
+      "id": "995296610083351120c71ce4f3ef1b9246b72199f5b4f31feeeff2078d3e2cbf",
+      "title": "Finance MagnatesTurkey Detains Prediction Market Promoters as Crackdown Moves Beyond Site Blocks",
+      "url": "https://www.tradingview.com/news/financemagnates:28a58eba3094b:0-turkey-detains-prediction-market-promoters-as-crackdown-moves-beyond-site-blocks/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-16T22:07:12.583Z"
     }
   ]
 }
