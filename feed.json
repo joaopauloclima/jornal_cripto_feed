@@ -1,118 +1,111 @@
 {
-  "generated_at": "2026-12-16T02:40:35.458Z",
-  "total": 16,
+  "generated_at": "2026-12-16T13:45:49.148Z",
+  "total": 15,
   "items": [
     {
-      "id": "8a86d9a797c6c97e290d64ae5a1f7516a7843103073c86ef5438b21a8ee0f944",
-      "title": "Business LineAsian stocks decline on Fed, AI trade concerns: Markets wrap",
-      "url": "https://www.tradingview.com/news/moodys:b381a7b45f58a:0-asian-stocks-decline-on-fed-ai-trade-concerns-markets-wrap/",
+      "id": "68e7d5ad1e241a71092e8783b6b48dbec1b1a7120243c811ad2a2af61f89b4af",
+      "title": "Dow Jones NewswiresU.S. Futures Rebound as Investor Sentiment Remains Mixed — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216004131:0-u-s-futures-rebound-as-investor-sentiment-remains-mixed-update/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.455Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "3fcc7c09db3fa7339739fea587620beee5f989dbf95749364e98c3f7a7a1bc02",
-      "title": "CointelegraphRushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "url": "https://www.tradingview.com/news/cointelegraph:f38bcd744094b:0-rushing-to-quantum-safe-wallets-isn-t-worth-the-risk-ethereum-dev-says/",
+      "id": "8edbf3c96dbb8bf36c2f5c970e69d25f610d82a707ba5df962d06a2c3fb67b25",
+      "title": "Dow Jones NewswiresBitcoin Tumbles Below $44,000 as Rate-Hike Bets Fuel Selloff — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216004063:0-bitcoin-tumbles-below-44-000-as-rate-hike-bets-fuel-selloff-update/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "fdda1937f0ecb85bb520b270e9afb88d768f84c1db22c95db3bcbb36d8e83ee5",
-      "title": "BeincryptoBitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash",
-      "url": "https://www.tradingview.com/news/beincrypto:0e2960329094b:0-bitcoin-etfs-keep-50-billion-in-net-inflows-despite-65-crash/",
+      "id": "646cc8a6212ae3b3c74091bac8fc9d3bcc286550b5cf191f09cfb4a537250064",
+      "title": "NewsBTCXRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
+      "url": "https://www.tradingview.com/news/newsbtc:3895f2045094b:0-xrp-whale-deposits-nearly-vanish-on-upbit-6-46-billion-xrp-still-on-the-exchange/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "0f952785a1c684671741304a4a8e1e1335c4e9685700838ecbba211d89e74c0b",
-      "title": "Crypto BriefingAnchorWatch CEO's AI-assisted audit of Bitcoin's SHRINCS post-quantum signature draft draws 600+ contributors",
-      "url": "https://www.tradingview.com/news/cryptobriefing:0788fbd00094b:0-anchorwatch-ceo-s-ai-assisted-audit-of-bitcoin-s-shrincs-post-quantum-signature-draft-draws-600-contributors/",
+      "id": "2f8080f51457749bb10713682281688cba01b94eec9510382b805070bc8ee5d8",
+      "title": "CointelegraphEthereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "url": "https://www.tradingview.com/news/cointelegraph:194190795094b:0-ethereum-staking-holds-up-despite-1-5m-eth-exit-queue-figment/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "fb3af6d6809a98d8c72ec34015c525f765696210a835170aae72379297d16238",
-      "title": "Dow Jones NewswiresNikkei Falls 2.4%, Tracking Wall Street Losses — Market Talk",
-      "url": "https://www.tradingview.com/news/DJN_DN20261215009187:0-nikkei-falls-2-4-tracking-wall-street-losses-market-talk/",
+      "id": "d16110774e7d8d11c51e6b5bb111d018780894218f15240d283afe906623fd00",
+      "title": "Crypto BriefingBinance's European wind-down may have triggered $1–2B in crypto sales, analyst Matthew Sigel estimates",
+      "url": "https://www.tradingview.com/news/cryptobriefing:ebf969b4e094b:0-binance-s-european-wind-down-may-have-triggered-1-2b-in-crypto-sales-analyst-matthew-sigel-estimates/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "acdb83f92eb1d7256335c155d24f324b84dd6eedf95baebbd65cebe43a8f019a",
-      "title": "CoinMarketCalNockchain: Sige mainnet fork introduces post-quantum spending locks - Jan 2027",
-      "url": "https://www.tradingview.com/news/coinmarketcal:b7734792c094b:0-nockchain-sige-mainnet-fork-introduces-post-quantum-spending-locks-jan-2027/",
+      "id": "050db6ad4bd50c8a63b0d2786fbd37599555f9380c1b7f97d31758a109914c1e",
+      "title": "CoindarYield Guild Games to Host EVE Frontier Game Night",
+      "url": "https://www.tradingview.com/news/coindar:7ff991aae094b:0-yield-guild-games-to-host-eve-frontier-game-night/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "09cab5c8ca609606929d70f6bd2b42c1075474f344b0382b6b2e34fe0b6f3335",
-      "title": "Dow Jones NewswiresNikkei May Fall, Tracking Wall Street Losses — Market Talk",
-      "url": "https://www.tradingview.com/news/DJN_DN20261215009019:0-nikkei-may-fall-tracking-wall-street-losses-market-talk/",
+      "id": "3a6f47e79651cd8446e42fd1510c5257236e16ab839767af0eb058c69490c0a9",
+      "title": "CoindarSteem to Close January–February 2027 Curator Applications on December 24",
+      "url": "https://www.tradingview.com/news/coindar:6cbd7f921094b:0-steem-to-close-january-february-2027-curator-applications-on-december-24/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "de7877330e3640b133dda53b29f3a2b8a52111e658496119c4f2765f7435cd9e",
-      "title": "BenzingaDow Jones, Nasdaq Flip Red on the Year: Nvidia Slump Deepens, Oracle Rips 10%",
-      "url": "https://www.tradingview.com/news/benzinga:c6d0f0d36094b:0-dow-jones-nasdaq-flip-red-on-the-year-nvidia-slump-deepens-oracle-rips-10/",
+      "id": "53c6eeb07ff99be6147608a34d6bc180cfbe37755920af8fd568164647ef67a0",
+      "title": "CointelegraphAI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "url": "https://www.tradingview.com/news/cointelegraph:59ce927db094b:0-ai-paper-claims-cryptographic-advance-poses-no-immediate-bitcoin-threat/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "417fd22e032d17b51b7f9121b1d503f543335dfd0b51787d22c9b51f5fde6c2a",
-      "title": "BenzingaBitcoin Is Down 24% in December but Anthony Pompliano Is Still Bullish",
-      "url": "https://www.tradingview.com/news/benzinga:f44dccb0f094b:0-bitcoin-is-down-24-in-december-but-anthony-pompliano-is-still-bullish/",
+      "id": "6564a44fc76efce9936520d8699b379f5720632e0e0eee1a47a45bd644e8d94a",
+      "title": "CoindarOasis to Hold a Discord Quiz",
+      "url": "https://www.tradingview.com/news/coindar:608493c4e094b:0-oasis-to-hold-a-discord-quiz/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "80f5cb1a1a59854f113b8799b6371c75948332c5f9f3d87aa5b6a523c74b09f9",
-      "title": "BloomingbitUS Senators Question Trump Family-Backed WLFI’s Bank Charter Bid, Raise USD1 Depegging Concerns",
-      "url": "https://www.tradingview.com/news/bloomingbit:fa0fe08d1094b:0-us-senators-question-trump-family-backed-wlfi-s-bank-charter-bid-raise-usd1-depegging-concerns/",
+      "id": "2d1d1542b43e796074927fd0daf2e0bee378fe7b7b863853f150e2a7a99992d9",
+      "title": "CoindarJUST Was Integrated with Metamask",
+      "url": "https://www.tradingview.com/news/coindar:9eebec168094b:0-just-was-integrated-with-metamask/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "0b68947e1405a75b9d75c28d3c3c328f5e98bd4fa91cabd975ce24f3411eb651",
-      "title": "CointelegraphBitcoin dormant for 15 years moves at record pace: Galaxy",
-      "url": "https://www.tradingview.com/news/cointelegraph:97be72d90094b:0-bitcoin-dormant-for-15-years-moves-at-record-pace-galaxy/",
+      "id": "f267ca1234ac53de03c9ea842808970d53efc5df2ebddae7158add0762c805f1",
+      "title": "CoindarAxie Infinity to Conduct Scheduled Maintenance on December 23",
+      "url": "https://www.tradingview.com/news/coindar:0d69a562f094b:0-axie-infinity-to-conduct-scheduled-maintenance-on-december-23/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "f14a0c1ffa3d78a6c8da29710dd1fd874dc918009010eec6968e05c82b310ff1",
-      "title": "The BlockDOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
-      "url": "https://www.tradingview.com/news/the_block:c9b0dd634094b:0-doj-charges-alleged-facilitator-of-multimillion-dollar-crypto-scam-center-in-myanmar/",
+      "id": "2a66a97538cf6eaaad0a923506dde682981f934304871907cc840606935462a2",
+      "title": "The BlockCoinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+      "url": "https://www.tradingview.com/news/the_block:f15937dbc094b:0-coinbase-launches-tokens-tracking-blackrock-s-ibit-and-10-other-ishares-etfs-on-base/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "4e45e88a7c514a2b4894b15cc75a1c97484d784e1123d9f6a9c9194f86c3b7f8",
-      "title": "BloomingbitZcash to Activate Quantum-Resistant Mainnet Upgrade on Dec. 17, Releases Zebra 8.0.0 Node Software",
-      "url": "https://www.tradingview.com/news/bloomingbit:ba862c863094b:0-zcash-to-activate-quantum-resistant-mainnet-upgrade-on-dec-17-releases-zebra-8-0-0-node-software/",
+      "id": "e2e7479619c6c4e8690fee8baa0c4a9f3c5898bc4054d5749e2205744ddb14f2",
+      "title": "Dow Jones NewswiresOne Thing I'm Watching: Share of Bitcoin Supply Held at a Loss — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216003368:0-one-thing-i-m-watching-share-of-bitcoin-supply-held-at-a-loss-wsj/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "48971304b5f106861f0348036b298bbffc6a8dcf4829d5042fdb0191ab562ae4",
-      "title": "CointelegraphWisdomTree secures SEC relief for tokenized ETF shares",
-      "url": "https://www.tradingview.com/news/cointelegraph:3262c5e23094b:0-wisdomtree-secures-sec-relief-for-tokenized-etf-shares/",
+      "id": "b2c5fca6359a1c6581fa88d22b8be0d4d56b3ecf0989f9efad46408e2b88aca2",
+      "title": "U.TodayShiba Inu Onchain Holders Reclaim 1.7 Million Milestone",
+      "url": "https://www.tradingview.com/news/u_today:b812c110d094b:0-shiba-inu-onchain-holders-reclaim-1-7-million-milestone/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     },
     {
-      "id": "9273eafcb130191cc6e52c6c57d0356ee68bc198c8677af25f01adb61d2f63b3",
-      "title": "Dow Jones NewswiresDow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears — Update",
-      "url": "https://www.tradingview.com/news/DJN_DN20261215008037:0-dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-update/",
+      "id": "43ae62ad1608eabcbcc2b3d6c92725f18ca7838106558ddfb33f85f5d15f48ef",
+      "title": "Crypto BriefingBitcoin whales added 45,931 BTC in five days near $44,000, analyst says",
+      "url": "https://www.tradingview.com/news/cryptobriefing:35e4c8e7f094b:0-bitcoin-whales-added-45-931-btc-in-five-days-near-44-000-analyst-says/",
       "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
-    },
-    {
-      "id": "5e01b9390f2b0be64111a1beaa52b6868ca8915cc405756958f1d6f854161451",
-      "title": "Finance MagnatesESMA Urges EU Crypto Users to Check Who Actually Holds Their Coins Before Forced Exits Hit",
-      "url": "https://www.tradingview.com/news/financemagnates:128fd91e4094b:0-esma-urges-eu-crypto-users-to-check-who-actually-holds-their-coins-before-forced-exits-hit/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-16T02:40:35.456Z"
+      "scraped_at": "2026-12-16T13:45:49.144Z"
     }
   ]
 }
