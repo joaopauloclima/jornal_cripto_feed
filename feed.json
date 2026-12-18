@@ -1,111 +1,118 @@
 {
-  "generated_at": "2026-12-18T12:28:01.255Z",
-  "total": 15,
+  "generated_at": "2026-12-18T17:54:21.986Z",
+  "total": 16,
   "items": [
     {
-      "id": "c3dfadd4d2174ff8a8535f72abe1c133e8f69f577bc925cb4a34d5314bd212dc",
-      "title": "Dow Jones NewswiresBitcoin Rally Reverses as Micron Drags Nasdaq Futures Lower — Update",
-      "url": "https://www.tradingview.com/news/DJN_DN20261218002822:0-bitcoin-rally-reverses-as-micron-drags-nasdaq-futures-lower-update/",
+      "id": "62df8823c020a1b0804ed5264a35e1f6488ca1a1c0e38049883c009eb248a03d",
+      "title": "Crypto BriefingJustin Sun urges USD1 holders to move to other stablecoins, citing freeze risk",
+      "url": "https://www.tradingview.com/news/cryptobriefing:8ae18143b094b:0-justin-sun-urges-usd1-holders-to-move-to-other-stablecoins-citing-freeze-risk/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "5e3d67fc1d105e3b740ece9e646856c61551dae8e0192c31dec49dbfad49f559",
-      "title": "CoinMarketCalStacks: Stacks schedules Shielded Transfers release - By 31 Dec 2027",
-      "url": "https://www.tradingview.com/news/coinmarketcal:da591b7c5094b:0-stacks-stacks-schedules-shielded-transfers-release-by-31-dec-2027/",
+      "id": "95c20f2d8d09bdd051948f49e98922e0af9ecfb72e3eeaaeb7cbb94eecdce31d",
+      "title": "CointelegraphBitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "url": "https://www.tradingview.com/news/cointelegraph:9d2e417a5094b:0-bitcoin-reclaims-45k-as-japan-raises-interest-rates-to-31-year-high/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "acc0800ae54a931df0620f67242fc17898aa519c8e88817528a715876ec3eebb",
-      "title": "CointelegraphAave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "url": "https://www.tradingview.com/news/cointelegraph:918a0ab31094b:0-aave-weighs-53m-treasury-contribution-to-clear-kelp-debt-on-ethereum/",
+      "id": "b470ed0961f2b6ee713dfb6387e5901e5c6b02ea9fe8ced6c90aafd5e7d15f98",
+      "title": "Crypto BriefingTrezor says it is ready to support post-quantum Bitcoin signing",
+      "url": "https://www.tradingview.com/news/cryptobriefing:6715b15d1094b:0-trezor-says-it-is-ready-to-support-post-quantum-bitcoin-signing/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "dca5c984d137fab822520349146cc98645df554b7707b23e6075dd5774a07484",
-      "title": "TradingViewKey facts: Aave DAO's $17.56M December revenue tops record; tool migrates positions to V4",
-      "url": "https://www.tradingview.com/news/tradingview:7645733f4f484:0-key-facts-aave-dao-s-17-56m-december-revenue-tops-record-tool-migrates-positions-to-v4/",
+      "id": "195b48c4921eef6a523b2e822ab773a0e9caccd89b2d65a0c9ddb8b48da7ccea",
+      "title": "Crypto BriefingGreg Maxwell warns a well-funded fork could exclude secp256k1 coins",
+      "url": "https://www.tradingview.com/news/cryptobriefing:73c7f1336094b:0-greg-maxwell-warns-a-well-funded-fork-could-exclude-secp256k1-coins/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "09c231166ddae55f6edfc2252365bf3252bf4f79cbb443c249c22ae56898f546",
-      "title": "TradingViewKey facts: Arbitrum plans quantum keys; Offchain works on council signing; S&P rates risk 2",
-      "url": "https://www.tradingview.com/news/tradingview:574205564e4a5:0-key-facts-arbitrum-plans-quantum-keys-offchain-works-on-council-signing-s-p-rates-risk-2/",
+      "id": "9e342a4a6b01c6800e7c05303fc4506e270af635ff9f9dd8cfa6b9b7b7bffef7",
+      "title": "Crypto BriefingEther spot ETFs gain $49.29 million as Bitcoin ETFs shed $89.35 million",
+      "url": "https://www.tradingview.com/news/cryptobriefing:add72b842094b:0-ether-spot-etfs-gain-49-29-million-as-bitcoin-etfs-shed-89-35-million/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "e0ebf5ff7c1a74eee3430c0eaaaee7138fd51c368dd62f7bd9f716892bd3094a",
-      "title": "TradingViewKey facts: Bitcoin ETFs see outflows; banks cut targets; researchers flag possible attack",
-      "url": "https://www.tradingview.com/news/tradingview:e8ef039a4d1f8:0-key-facts-bitcoin-etfs-see-outflows-banks-cut-targets-researchers-flag-possible-attack/",
+      "id": "574772125baa305709af374827f6a6fd0a220c1c7ef8ce7c4da4cda3f6291548",
+      "title": "Crypto BriefingBitcoin whale reportedly moves $23 million in BTC after 15 years of dormancy",
+      "url": "https://www.tradingview.com/news/cryptobriefing:e39330d8f094b:0-bitcoin-whale-reportedly-moves-23-million-in-btc-after-15-years-of-dormancy/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "b5abba06aa75595d4a32de387fca6471cb939d3710a89cfa86ba417d8f79f9f4",
-      "title": "TradingViewKey facts: Cardano node cleared; Leios testnet hits 60-fold throughput, candidate 93% complete",
-      "url": "https://www.tradingview.com/news/tradingview:a843f2a4668b8:0-key-facts-cardano-node-cleared-leios-testnet-hits-60-fold-throughput-candidate-93-complete/",
+      "id": "2c60bf762f885fcbb7111802b2e955a978affd5c7017206091679aa2f7d0eef2",
+      "title": "The BlockEthereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+      "url": "https://www.tradingview.com/news/the_block:228875453094b:0-ethereum-developers-dump-20-hegota-proposals-to-prioritize-post-quantum-security/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "bad7d0033de035210bdefcabe78f7f4f146ed696896413852685dc465dd78be9",
-      "title": "TradingViewKey facts: Chainlink adds NYSE data; Ondo adds 16-market oracle; Curve adds verifier",
-      "url": "https://www.tradingview.com/news/tradingview:18918c49d1d1d:0-key-facts-chainlink-adds-nyse-data-ondo-adds-16-market-oracle-curve-adds-verifier/",
+      "id": "d1633b2ee98114c9e08732afa798430190d9fb7b322f274e508b85a7748cf2a6",
+      "title": "Crypto BriefingCoinShares research head says liquidity, not Bitcoin's network, is driving the sell-off",
+      "url": "https://www.tradingview.com/news/cryptobriefing:16017ae58094b:0-coinshares-research-head-says-liquidity-not-bitcoin-s-network-is-driving-the-sell-off/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "3f357991a3f70e3ba5072a03e56793cc2b0b5c70647dcb5e9576444d3f77f134",
-      "title": "TradingViewKey facts: Ethereum ETFs net $49.2 million; Drake urges coin move; Glamsterdam targets 2027",
-      "url": "https://www.tradingview.com/news/tradingview:4dff2637dbd26:0-key-facts-ethereum-etfs-net-49-2-million-drake-urges-coin-move-glamsterdam-targets-2027/",
+      "id": "eea1f189da9516228654bf804af5016c0150e32a6f39a53d2aa7b81f62057380",
+      "title": "BenzingaAre Bitcoin Whales Accumulating? Not Quite, VanEck Says",
+      "url": "https://www.tradingview.com/news/benzinga:c7f29ab30094b:0-are-bitcoin-whales-accumulating-not-quite-vaneck-says/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "fd3a61d0a6dc9549f24b563b5a3d04a3692a5ea3565fd46135f83908bb6a647c",
-      "title": "TradingViewKey facts: Lido votes on buyback trigger; proposes $30M budget; targets 17% net revenue",
-      "url": "https://www.tradingview.com/news/tradingview:eac7abbf81893:0-key-facts-lido-votes-on-buyback-trigger-proposes-30m-budget-targets-17-net-revenue/",
+      "id": "7a4abe2c6ddf30bc9aecd8b6930f60071312a36860dbc53bd8aee5b3081832c6",
+      "title": "Dow Jones NewswiresDarden Says Uber Met Requirements for Third-Party Delivery — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218005036:0-darden-says-uber-met-requirements-for-third-party-delivery-market-talk/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "2b0effd07ce1bb22035533e4e5bb587cb692feeb26fd8641cdba253791445687",
-      "title": "TradingViewKey facts: Solana Sol Strategy sold tokens; quantum move to Feb 2027; S&P rated Solana 2",
-      "url": "https://www.tradingview.com/news/tradingview:c67a5d79a8011:0-key-facts-solana-sol-strategy-sold-tokens-quantum-move-to-feb-2027-s-p-rated-solana-2/",
+      "id": "0d0591d2f73719b81ac858621cfbe686dcce2815f700ffc4b0d1d62b3d4d6f2d",
+      "title": "BenzingaEthereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows",
+      "url": "https://www.tradingview.com/news/benzinga:044bef16f094b:0-ethereum-just-overtook-usdt-again-but-there-s-a-bigger-story-hiding-in-etf-flows/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "d2baea5b60b4fea34cd376e2b823074c713b71b252306d9304dd2a8f08c704a3",
-      "title": "TradingViewKey facts: Stacks’ sBTC signer set gains Validation Cloud; Meria joins as signer",
-      "url": "https://www.tradingview.com/news/tradingview:f827f9c1c9cba:0-key-facts-stacks-sbtc-signer-set-gains-validation-cloud-meria-joins-as-signer/",
+      "id": "0de655ccb6b225c61c73704f289b5aa47bea4dd5c1a66e716dfb602eaad46709",
+      "title": "Crypto BriefingBitcoin's NUPL falls to its lowest level in nearly four years",
+      "url": "https://www.tradingview.com/news/cryptobriefing:6d1a16ebf094b:0-bitcoin-s-nupl-falls-to-its-lowest-level-in-nearly-four-years/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "0a6f8f81cd38f9d2e144f4860e206dbd6a8fcfdb4a51b25891919d0cf8317d03",
-      "title": "TradingViewKey facts: Stellar MoneyGram test ends; contracts verify signatures; phase two due Q1 2027",
-      "url": "https://www.tradingview.com/news/tradingview:fe656f1609ff9:0-key-facts-stellar-moneygram-test-ends-contracts-verify-signatures-phase-two-due-q1-2027/",
+      "id": "ea4dd34c7d137b9544ebfd817d81f0f97a3246f21983c44c4b2ef2fec8d6be9f",
+      "title": "Binance NewsGrayscale Says HYPE Valuation More Attractive After Selloff, Sees Hyperliquid Earning About $1.5 Billion in 2027",
+      "url": "https://www.tradingview.com/news/binance_news:1633e2890094b:0-grayscale-says-hype-valuation-more-attractive-after-selloff-sees-hyperliquid-earning-about-1-5-billion-in-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "1ad6997b5b590177bc7eff3d76936d9a1e3b61c6d7a22881b4e659fa8d121ceb",
-      "title": "TradingViewKey facts: Tether Russia VAT bill advances; Bitcoin holdings reach $8.37 billion; freezes illicit USDT",
-      "url": "https://www.tradingview.com/news/tradingview:013bb03cb3844:0-key-facts-tether-russia-vat-bill-advances-bitcoin-holdings-reach-8-37-billion-freezes-illicit-usdt/",
+      "id": "cc68914c3e59e51058b3edb36e8111a389e806d3abc45211dff805f6e2288b6a",
+      "title": "Binance NewsBNB Chain Reports $6.7 Billion in RWA Distributed Asset Value and 2.37 Million Holders",
+      "url": "https://www.tradingview.com/news/binance_news:58d85dc23094b:0-bnb-chain-reports-6-7-billion-in-rwa-distributed-asset-value-and-2-37-million-holders/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     },
     {
-      "id": "f6212904a23bff8892fda8885e467925dea471110771d1f17d240d2ebaf2bb00",
-      "title": "TradingViewKey facts: USDC Russia passes VAT bill; Carrefour transfers USDC; U.S. Bank subscribes to fund",
-      "url": "https://www.tradingview.com/news/tradingview:b4a44577640b0:0-key-facts-usdc-russia-passes-vat-bill-carrefour-transfers-usdc-u-s-bank-subscribes-to-fund/",
+      "id": "8b06037f6907f6ef91bda88415740fc14bb0f8dcdf6761bc3ca7d02754d4217e",
+      "title": "Binance NewsHyperliquid Validators to Vote on APEX Perpetual Delisting Proposal on December 22",
+      "url": "https://www.tradingview.com/news/binance_news:8aa2a9005094b:0-hyperliquid-validators-to-vote-on-apex-perpetual-delisting-proposal-on-december-22/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T12:28:01.252Z"
+      "scraped_at": "2026-12-18T17:54:21.982Z"
+    },
+    {
+      "id": "94b5e517f3d69bf52a84c557c8178142210df67b29db647ef08065b7c95fa40b",
+      "title": "U.TodayUnknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally",
+      "url": "https://www.tradingview.com/news/u_today:3c88de4b1094b:0-unknown-shiba-inu-whale-grabs-122-8-billion-shib-ahead-of-potential-santa-rally/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T17:54:21.982Z"
     }
   ]
 }
