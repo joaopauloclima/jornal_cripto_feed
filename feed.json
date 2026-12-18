@@ -1,111 +1,118 @@
 {
-  "generated_at": "2026-12-17T20:49:08.280Z",
-  "total": 15,
+  "generated_at": "2026-12-18T00:20:03.917Z",
+  "total": 16,
   "items": [
     {
-      "id": "5c111a449cf502aa82f1ae238d5180a485f2746b8c8c72e5bd80f431e0c73662",
-      "title": "Dow Jones NewswiresBitcoin Surges as Wider Crypto Market Bounces — 2nd Update",
-      "url": "https://www.tradingview.com/news/DJN_DN20261217007945:0-bitcoin-surges-as-wider-crypto-market-bounces-2nd-update/",
+      "id": "65bc1bf047f8c9802550592989ac42c6fce25c86b0ced629fe4b811c1071c5f2",
+      "title": "CoinMarketCalEspresso: PQAI Account transfers open on Ethereum - By 30 Jun 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:5cbef05a3094b:0-espresso-pqai-account-transfers-open-on-ethereum-by-30-jun-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "cbe6cdf12f81a6776ece634e06d681dec289d3b964c20c9101df93d90717b285",
+      "title": "CoinMarketCalEspresso: PQAI Accounts Launch on Ethereum - Q1 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:8c508d2e6094b:0-espresso-pqai-accounts-launch-on-ethereum-q1-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "7f7e864d234712943875e52d72bf0134c7025ad9ea6810e93cbe4119feb68f7d",
+      "title": "CoinMarketCalEthereum Classic: Zero Base Fee Fork Rolls Out on Testnet First - Q1 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:16a55045d094b:0-ethereum-classic-zero-base-fee-fork-rolls-out-on-testnet-first-q1-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "cf9cb96e8daba843643b35b94f56d76d249f280148bddbfb31b8d35e35e9b594",
+      "title": "Dow Jones NewswiresNikkei May Rise, Tracking Wall Street Rally — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217010371:0-nikkei-may-rise-tracking-wall-street-rally-market-talk/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "6a78afc98a3406f3d8ea3d2fcc4f379c0d3499598ec52e6ca478f8616e076d9d",
+      "title": "CointelegraphBase forms quantum security group with Coinbase, Ledger and Uniswap",
+      "url": "https://www.tradingview.com/news/cointelegraph:a6e5a8492094b:0-base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "ae62c60798fe7c80525dc6959429de198bb43b9d6b3749db752afe7e45392d5d",
+      "title": "U.TodayETH Price Jumps 11% as S&P Ranks Ethereum Lowest-Risk Network",
+      "url": "https://www.tradingview.com/news/u_today:55c503a02094b:0-eth-price-jumps-11-as-s-p-ranks-ethereum-lowest-risk-network/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "55de57ad383f581112ab61df7b5e6622e8d9e1b38ecda722e14721d6b41b6bd9",
+      "title": "U.TodayXRP Crushes Ethereum in South Korea, Official Data Shows",
+      "url": "https://www.tradingview.com/news/u_today:0799eb0b4094b:0-xrp-crushes-ethereum-in-south-korea-official-data-shows/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "263e54ff8e6c46a50f1d05823c869722ca71b0596c5e613e2d04945a5355bb19",
+      "title": "Beincrypto3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
+      "url": "https://www.tradingview.com/news/beincrypto:97b4926ee094b:0-3-reasons-behind-today-s-crypto-rally-as-bitcoin-jumps-8/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "a6edf769e359ce92cdf0d20a93f6455c1aa3f8fb2b557880fee99a643507bcf1",
+      "title": "CoinMarketCalEigenCloud (prev. EigenLayer): Darkbloom Launches Public Beta with AMD - 17 Dec 2026",
+      "url": "https://www.tradingview.com/news/coinmarketcal:00704318a094b:0-eigencloud-prev-eigenlayer-darkbloom-launches-public-beta-with-amd-17-dec-2026/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "1ce69c3e4ea374db9aa3a5570ddb8846d5d5eed80bb701236838549bc0a4eaf5",
+      "title": "CoinMarketCalSolana: Quantumglow upgrade switches consensus to hash-based signatures - Q4 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:03eabe99d094b:0-solana-quantumglow-upgrade-switches-consensus-to-hash-based-signatures-q4-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "18117b1da792c201d50254b6871a2706dea932eb0fd65d70759e281cc14bdf13",
+      "title": "CoinMarketCalEigenCloud (prev. EigenLayer): Eigen Labs Sets Target to End EIGEN Inflation - By 01 Feb 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:8510b836c094b:0-eigencloud-prev-eigenlayer-eigen-labs-sets-target-to-end-eigen-inflation-by-01-feb-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "a8aa9cc0f0d9ff67367f6509a208252e6c096463341701c884fdceb297808359",
+      "title": "Dow Jones NewswiresBitcoin Surges as Wider Crypto Market Bounces — 2nd Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217008054:0-bitcoin-surges-as-wider-crypto-market-bounces-2nd-update/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
+    },
+    {
+      "id": "0bb717270e5df4c033e34169b095bdae1f2d532ea465cd266e018eab4a72ecee",
+      "title": "CointelegraphJapan’s megabanks near stablecoin trading approval: Report",
+      "url": "https://www.tradingview.com/news/cointelegraph:bd00588f7094b:0-japan-s-megabanks-near-stablecoin-trading-approval-report/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-18T00:20:03.915Z"
     },
     {
       "id": "1276c205148e740421701e2e6b776d06aacbe06e79a6c20447353e5dfe8b3d0c",
       "title": "Crypto BriefingVanEck says Bitcoin whale 'accumulation' is mostly coins moving to new address types",
       "url": "https://www.tradingview.com/news/cryptobriefing:2a3bd2843094b:0-vaneck-says-bitcoin-whale-accumulation-is-mostly-coins-moving-to-new-address-types/",
       "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
+      "scraped_at": "2026-12-18T00:20:03.915Z"
     },
     {
       "id": "8e2c9ac0a5d7bc6ca8d5c55de9aa358cb5b21e2d8441c518951c39ee38e221cd",
       "title": "The BlockJPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
       "url": "https://www.tradingview.com/news/the_block:a2bfbe9fa094b:0-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears/",
       "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
+      "scraped_at": "2026-12-18T00:20:03.915Z"
     },
     {
-      "id": "775f432c24eef6166b01eaee3853cdc3cd916ba7882f9d0d28a65622bbb7fce0",
-      "title": "Crypto BriefingMercado Bitcoin reopens crypto withdrawals 45 days after November hack",
-      "url": "https://www.tradingview.com/news/cryptobriefing:c60d784fb094b:0-mercado-bitcoin-reopens-crypto-withdrawals-45-days-after-november-hack/",
+      "id": "cf36d15ec212cc13bdf78d08349d000969f15359e3be8a07ec3b18f1216ba40d",
+      "title": "BloomingbitOne-Third of Ethereum Supply Faces Potential Quantum Threat; 13 Million ETH Held on Exchanges",
+      "url": "https://www.tradingview.com/news/bloomingbit:fa800ddeb094b:0-one-third-of-ethereum-supply-faces-potential-quantum-threat-13-million-eth-held-on-exchanges/",
       "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "941bac047f812db1a601ebce67d78523855c0c280d1ae6aaac545c161e9ad3a1",
-      "title": "CointelegraphS&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-      "url": "https://www.tradingview.com/news/cointelegraph:86c9e8807094b:0-s-p-ranks-ethereum-lowest-risk-for-defi-lending-ahead-of-solana-and-base/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "b8be9fc406d2a088d7360f6c8c044aeaccece643f7aabdc52d81f1b614b317f5",
-      "title": "BeincryptoBinance Post-Quantum Overhaul Is 80% Done, With One American Wildcard",
-      "url": "https://www.tradingview.com/news/beincrypto:403a7d995094b:0-binance-post-quantum-overhaul-is-80-done-with-one-american-wildcard/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "1b2c53eec32414d882f7bc56118577d6cffd8e1bc8baabd2ec282985456647e3",
-      "title": "Crypto BriefingGlassnode says Bitcoin sellers showed less urgency in drop below $43,000",
-      "url": "https://www.tradingview.com/news/cryptobriefing:aa7bfbb31094b:0-glassnode-says-bitcoin-sellers-showed-less-urgency-in-drop-below-43-000/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "7c46ac4e066454ebb5380d77b79ef981143f47aabb566e9c3d373696dd81974d",
-      "title": "Crypto BriefingValidation Cloud joins sBTC signer set to help secure Bitcoin transfers on Stacks",
-      "url": "https://www.tradingview.com/news/cryptobriefing:16ea092cb094b:0-validation-cloud-joins-sbtc-signer-set-to-help-secure-bitcoin-transfers-on-stacks/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "a88f8acc7a543c59282ef19aaf85bd77814072b2451cfb3419b633dc7dc34232",
-      "title": "BenzingaMark Yusko Says Bitcoin in 'Screaming Buy' Zone, Eyes 2027 Fund",
-      "url": "https://www.tradingview.com/news/benzinga:bef3f6517094b:0-mark-yusko-says-bitcoin-in-screaming-buy-zone-eyes-2027-fund/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "3d263f62e7a337e22ae16125f16e81ad02d512bece38e0afe75253e516b9e8c5",
-      "title": "The BlockBinance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-      "url": "https://www.tradingview.com/news/the_block:81b06376f094b:0-binance-lays-out-post-quantum-plan-with-infrastructure-upgrades-wallet-migration-and-10m-funding/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "e003e1f056e3cc415616e4a4da217e535072e338efc8dd871b12ca77d39ac41f",
-      "title": "BenzingaXRP Won't 'Retire Your Bloodline' If Nobody Uses It, Flare CEO Warns",
-      "url": "https://www.tradingview.com/news/benzinga:2528d62c3094b:0-xrp-won-t-retire-your-bloodline-if-nobody-uses-it-flare-ceo-warns/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "f7eba177b86119f49029955b99af668bad7d4e7a5eef5d28af7e5e5acad9f3cc",
-      "title": "The BlockArbitrum developer targets 2027 for post-quantum upgrades as co-founder warns of more immediate AI risk",
-      "url": "https://www.tradingview.com/news/the_block:61ba2cba8094b:0-arbitrum-developer-targets-2027-for-post-quantum-upgrades-as-co-founder-warns-of-more-immediate-ai-risk/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "ce8281ba706cd69fb1bf863f3025ccc686ec846a66a07077d9c345923ea9e573",
-      "title": "Crypto BriefingEthereum crowd optimism climbs to highest level since July, Santiment data shows",
-      "url": "https://www.tradingview.com/news/cryptobriefing:86ba26b28094b:0-ethereum-crowd-optimism-climbs-to-highest-level-since-july-santiment-data-shows/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "5ce0ded81a7878fb642be40074a3097dab3ddd704fb7b01c1f31e624f95cc808",
-      "title": "CointelegraphRussia, Brazil move to close gaps in crypto regulation",
-      "url": "https://www.tradingview.com/news/cointelegraph:d35b084b4094b:0-russia-brazil-move-to-close-gaps-in-crypto-regulation/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
-    },
-    {
-      "id": "33b19aaf474a2de01452d262a55e76b25c647fcd9cae0c0b04306b53192a3698",
-      "title": "Crypto BriefingARK Invest says Bitcoin developers answered a national security advisory within 12 hours",
-      "url": "https://www.tradingview.com/news/cryptobriefing:336ebe82b094b:0-ark-invest-says-bitcoin-developers-answered-a-national-security-advisory-within-12-hours/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-17T20:49:08.277Z"
+      "scraped_at": "2026-12-18T00:20:03.915Z"
     }
   ]
 }
