@@ -1,118 +1,111 @@
 {
-  "generated_at": "2026-12-18T21:45:34.512Z",
-  "total": 16,
+  "generated_at": "2026-12-19T01:05:27.567Z",
+  "total": 15,
   "items": [
+    {
+      "id": "0c43acb5f235eaaa0d68791b8dda0ea439c572391b8a9479dbd0f53169c59418",
+      "title": "The BlockSEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "url": "https://www.tradingview.com/news/the_block:c95cbf15d094b:0-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-to-tokens/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-19T01:05:27.564Z"
+    },
+    {
+      "id": "103adf87f4d2573d7a5f6661bf6bace4cb35cf5ebabe582ef7a11948c67dfefb",
+      "title": "CointelegraphBinance restricts KuCoin transactions following EU sanctions",
+      "url": "https://www.tradingview.com/news/cointelegraph:bf5128732094b:0-binance-restricts-kucoin-transactions-following-eu-sanctions/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-19T01:05:27.564Z"
+    },
+    {
+      "id": "9ba0da2c4c2651a3cd90156af5d1bc3fb8e07b0c5bcac783a34a80035cf78961",
+      "title": "U.TodayGALA Exploit Alert: Uniswap, Aave and Curve Tokens Reportedly Stolen",
+      "url": "https://www.tradingview.com/news/u_today:8660ce425094b:0-gala-exploit-alert-uniswap-aave-and-curve-tokens-reportedly-stolen/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-19T01:05:27.564Z"
+    },
     {
       "id": "e777f6179dd7cfaf5d67b8817db7223d76638b71877d661971413ce4020c3a35",
       "title": "CointelegraphBittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
       "url": "https://www.tradingview.com/news/cointelegraph:5a5ec8d84094b:0-bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
+      "scraped_at": "2026-12-19T01:05:27.564Z"
+    },
+    {
+      "id": "31800fe496f26da3b882274a3721983a487dd72b1046b30c54c51f43ff701250",
+      "title": "BenzingaForget Bitcoin, XRP: This Altcoin Could Go 100X If Standard Chartered Is Right",
+      "url": "https://www.tradingview.com/news/benzinga:558609ee8094b:0-forget-bitcoin-xrp-this-altcoin-could-go-100x-if-standard-chartered-is-right/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-19T01:05:27.564Z"
     },
     {
       "id": "1a216163a63eae25e77ad68131c85f1954d56e0245dd33348d239979aa507194",
       "title": "Crypto BriefingTexas regulators approve grid fee rules that could raise costs for Bitcoin miners and AI data centers",
       "url": "https://www.tradingview.com/news/cryptobriefing:752ff794c094b:0-texas-regulators-approve-grid-fee-rules-that-could-raise-costs-for-bitcoin-miners-and-ai-data-centers/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
+      "scraped_at": "2026-12-19T01:05:27.564Z"
     },
     {
       "id": "2e086a6a12c947f38f18e95b8e06f542ff5aacd4bd79d640356d47e2c78af3e1",
       "title": "CointelegraphTexas adopts new power grid fees for Bitcoin miners, AI data centers",
       "url": "https://www.tradingview.com/news/cointelegraph:3fe4ed0d1094b:0-texas-adopts-new-power-grid-fees-for-bitcoin-miners-ai-data-centers/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
+      "scraped_at": "2026-12-19T01:05:27.564Z"
+    },
+    {
+      "id": "dd8b5cce8a5635bd74d3f1922766cf0f1e8492bde22f3e52baf5a74c66a9d7ee",
+      "title": "CoinpediaBNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed",
+      "url": "https://www.tradingview.com/news/coinpedia:cb518b126094b:0-bnb-chain-and-xrp-ledger-lead-in-30-day-rwa-inflows-as-solana-and-ethereum-bleed/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-19T01:05:27.564Z"
     },
     {
       "id": "76c1ac1f5e2e2ad62716d0c23cddf7e71ddef48f7a209f9e0f7bac0e1f5ce864",
       "title": "Crypto BriefingBitcoin futures open interest nears 3% of market cap, Glassnode says",
       "url": "https://www.tradingview.com/news/cryptobriefing:c4b0eb6a2094b:0-bitcoin-futures-open-interest-nears-3-of-market-cap-glassnode-says/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
+      "scraped_at": "2026-12-19T01:05:27.564Z"
+    },
+    {
+      "id": "37f491f7815270b4c7445d020b85dd2b5eca90c0158984d6a75fb1343c31f1f3",
+      "title": "Finance MagnatesWhiteBIT Secures Dubai Exchange Licence and Seeks Separate Approval for Crypto Custody",
+      "url": "https://www.tradingview.com/news/financemagnates:0265775e8094b:0-whitebit-secures-dubai-exchange-licence-and-seeks-separate-approval-for-crypto-custody/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-19T01:05:27.564Z"
     },
     {
       "id": "8284942afa9183058a671903ff2eaa58233fc5418cfce74784d690046992bb92",
       "title": "CoinMarketCalVictoria VR: Magic Madness VR launches on Steam and enters Meta Quest early access - 18 Dec 2026",
       "url": "https://www.tradingview.com/news/coinmarketcal:439464cc0094b:0-victoria-vr-magic-madness-vr-launches-on-steam-and-enters-meta-quest-early-access-18-dec-2026/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
+      "scraped_at": "2026-12-19T01:05:27.564Z"
     },
     {
       "id": "14c8e9c1eff7cbf8a6ba243dbd1d05e66c7698000568fa6dc63b525fcbe9bdbe",
       "title": "CoinMarketCalUSD.AI: USD.AI funds its first floating-rate loan - 18 Dec 2026",
       "url": "https://www.tradingview.com/news/coinmarketcal:1010496ee094b:0-usd-ai-usd-ai-funds-its-first-floating-rate-loan-18-dec-2026/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
+      "scraped_at": "2026-12-19T01:05:27.564Z"
     },
     {
       "id": "08f15a3f740539b27e950e248ac1f14aff49a5e575d7494d87bebe03b1b87248",
       "title": "CoinMarketCalTRON: TRON and Axiym launch the TRON Payment Alliance - 18 Dec 2026",
       "url": "https://www.tradingview.com/news/coinmarketcal:569392fe1094b:0-tron-tron-and-axiym-launch-the-tron-payment-alliance-18-dec-2026/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
+      "scraped_at": "2026-12-19T01:05:27.564Z"
+    },
+    {
+      "id": "a3580e16e04413854902de2f997704da69e3ef03bbc1efed14659381ffebecac",
+      "title": "BenzingaBitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On?",
+      "url": "https://www.tradingview.com/news/benzinga:058e1e597094b:0-bitcoin-etfs-face-first-ever-7b-annual-outflows-what-is-going-on/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-19T01:05:27.564Z"
     },
     {
       "id": "b649d75d4f9a99c82b5eb88648c62fffa09cff39cc29783d02f223c77aa9c0a4",
       "title": "CointelegraphFrench Parliament passes 2027 budget without stablecoin swap tax",
       "url": "https://www.tradingview.com/news/cointelegraph:50386c518094b:0-french-parliament-passes-2027-budget-without-stablecoin-swap-tax/",
       "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
-    },
-    {
-      "id": "83330fc4eaf10cd651acbbf3b7bae8e90ff89072ab38eabd4fc23d80f69eaad7",
-      "title": "Dow Jones NewswiresPressure on Bitcoin Shows Longer-Term Effect of Quantum Fears — Market Talk",
-      "url": "https://www.tradingview.com/news/DJN_DN20261218006616:0-pressure-on-bitcoin-shows-longer-term-effect-of-quantum-fears-market-talk/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
-    },
-    {
-      "id": "5a6a08fb1e11603167114b2d09f85964d76239b2b7fe4a54ef14189c2c27718e",
-      "title": "CointelegraphSEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "url": "https://www.tradingview.com/news/cointelegraph:e5e79ffa4094b:0-sec-staff-grants-relief-for-bullish-equiniti-stock-tokenization/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
-    },
-    {
-      "id": "2100b3094746ca1ae3f01db629b29446b9484744907498eac1c5a103bd7be364",
-      "title": "Crypto BriefingGalaxy Research says 1.24M Bitcoin moved by custodians overstated sell-offs and losses",
-      "url": "https://www.tradingview.com/news/cryptobriefing:692663732094b:0-galaxy-research-says-1-24m-bitcoin-moved-by-custodians-overstated-sell-offs-and-losses/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
-    },
-    {
-      "id": "1c2bb9e51955f2dd5b54636ca37ef2760317707663f761c83cfd958553199123",
-      "title": "BenzingaHas Bitcoin's Bottoming Process Begun? ‘$40,000 Is Enough,’ Analyst Says",
-      "url": "https://www.tradingview.com/news/benzinga:c51340290094b:0-has-bitcoin-s-bottoming-process-begun-40-000-is-enough-analyst-says/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
-    },
-    {
-      "id": "14d674fa017b9d5043037fb34118d4765ff009ffe7028b422d9febf3ac271c10",
-      "title": "BenzingaBitcoin ETFs Face a Reality Check: What QQQ’s 2002 Crash Says About Their Future",
-      "url": "https://www.tradingview.com/news/benzinga:08f0654d9094b:0-bitcoin-etfs-face-a-reality-check-what-qqq-s-2002-crash-says-about-their-future/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
-    },
-    {
-      "id": "06b09d9028f65870f344c7aebb4ef501fe9f0a8c78a885294cedbd3e1dd6e736",
-      "title": "Dow Jones NewswiresHyperliquid Up Nearly 5% as Analysts Mull Price — Market Talk",
-      "url": "https://www.tradingview.com/news/DJN_DN20261218006083:0-hyperliquid-up-nearly-5-as-analysts-mull-price-market-talk/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
-    },
-    {
-      "id": "f2e7291047b84b864f4582b09b456f1b1ad0b5ae2717213f323b4fe924e3380b",
-      "title": "Coinpedia34.4% of Ethereum Supply Faces Potential Quantum Risk, Glassnode Finds",
-      "url": "https://www.tradingview.com/news/coinpedia:5f6eb27d1094b:0-34-4-of-ethereum-supply-faces-potential-quantum-risk-glassnode-finds/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
-    },
-    {
-      "id": "ac08c921331b951a65ae930d08f03c2ae8d46ae324b043f3f731b800214de185",
-      "title": "BenzingaJPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record",
-      "url": "https://www.tradingview.com/news/benzinga:674bf143f094b:0-jpmorgan-bitcoin-in-extreme-bearish-territory-as-ibit-shorts-hit-record/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-18T21:45:34.510Z"
+      "scraped_at": "2026-12-19T01:05:27.564Z"
     }
   ]
 }
