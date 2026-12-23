@@ -1,111 +1,118 @@
 {
-  "generated_at": "2026-12-22T22:29:39.468Z",
-  "total": 15,
+  "generated_at": "2026-12-23T02:57:20.190Z",
+  "total": 16,
   "items": [
+    {
+      "id": "76fcada944fb7024284b64ee80cf3aa51509f51bdc982efdfb39e6afbf74b55a",
+      "title": "CointelegraphUS lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "url": "https://www.tradingview.com/news/cointelegraph:7187d67dc094b:0-us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-23T02:57:20.187Z"
+    },
+    {
+      "id": "a8f19c56fea8eb9d3ac12138a9291ab216bd9a3b557dd6e417b545280791dc67",
+      "title": "CoinMarketCalBedrock: BOB plans to halt its chain - By 20 Mar 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:a97bd95b8094b:0-bedrock-bob-plans-to-halt-its-chain-by-20-mar-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-23T02:57:20.187Z"
+    },
+    {
+      "id": "e77e6f4ed3ff2488138fb05bf1cd87ae5b225532033d88d9fef90a5e4ed05d1f",
+      "title": "CoinMarketCalFiro: Spark moves to the P-384 curve - Q1 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:cb93b6acf094b:0-firo-spark-moves-to-the-p-384-curve-q1-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-23T02:57:20.187Z"
+    },
+    {
+      "id": "12e11cad5be305104ef578946dc3a4bba6a8e0eb2f80213f8a324f337065fbda",
+      "title": "CoinMarketCalQuant: The Clearing House plans On-Chain Money Initiative launch - By 30 Jun 2027",
+      "url": "https://www.tradingview.com/news/coinmarketcal:e3ae1f78c094b:0-quant-the-clearing-house-plans-on-chain-money-initiative-launch-by-30-jun-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-23T02:57:20.187Z"
+    },
+    {
+      "id": "2506b77d639ca2e70f740a25dfadf90d9b43ec9b091bed0c3f79cbc01d0c45e3",
+      "title": "BeincryptoBitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave",
+      "url": "https://www.tradingview.com/news/beincrypto:c53ec45b9094b:0-bitcoin-price-jumps-10-after-600-million-crypto-liquidation-wave/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-23T02:57:20.187Z"
+    },
+    {
+      "id": "8c06314c91c8486f7010aa23c9cc6d2c1b6aa03ed2b733d9eacdfdae6d690272",
+      "title": "CointelegraphCrypto exchange Paribu halts withdrawals after hot wallet incident",
+      "url": "https://www.tradingview.com/news/cointelegraph:4e0f27e2f094b:0-crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-23T02:57:20.187Z"
+    },
     {
       "id": "454dc9619406af5f6e6ba6f39591b390c12a4bee23117dc74e5bf48ae38969a2",
       "title": "Seeking AlphaBitcoin's quantum worries ease? Anthropic's research sparks 6% surge",
       "url": "https://www.tradingview.com/news/seekingalpha:060c3533d094b:0-bitcoin-s-quantum-worries-ease-anthropic-s-research-sparks-6-surge/",
       "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.465Z"
+      "scraped_at": "2026-12-23T02:57:20.187Z"
+    },
+    {
+      "id": "908664489a9dcda619a498cae59679da79240d22ba5a9e8befe9b62a07a201f4",
+      "title": "Finance MagnatesRedStone Tracked 14 Equity Markets Open 24/7. Just 6.5% of Volume Came on Weekends",
+      "url": "https://www.tradingview.com/news/financemagnates:3b6e9e33e094b:0-redstone-tracked-14-equity-markets-open-24-7-just-6-5-of-volume-came-on-weekends/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-23T02:57:20.187Z"
     },
     {
       "id": "9c7dc2ea3155a405ccbe658022c1d3a1ced5379c117f89155d2911f8a56cded4",
       "title": "The BlockZcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
       "url": "https://www.tradingview.com/news/the_block:84dc53f96094b:0-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes/",
       "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.465Z"
+      "scraped_at": "2026-12-23T02:57:20.187Z"
     },
     {
       "id": "784dc7cb3eb36cbe99417b889497b87e275198c2b715ae936a3475472d8b48b2",
       "title": "CoinMarketCalQuickswap: QuickX launches order book trading on Base - 22 Dec 2026",
       "url": "https://www.tradingview.com/news/coinmarketcal:c094cbf4d094b:0-quickswap-quickx-launches-order-book-trading-on-base-22-dec-2026/",
       "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.465Z"
+      "scraped_at": "2026-12-23T02:57:20.187Z"
     },
     {
       "id": "c8deb0251b5024d9985831328751cadb8426e8c942d35396e2ba5b3ec905b41c",
       "title": "CoinMarketCalCelo: Network adds revenue streams from FX swaps and tokenized assets - By 30 Jun 2027",
       "url": "https://www.tradingview.com/news/coinmarketcal:5196d769f094b:0-celo-network-adds-revenue-streams-from-fx-swaps-and-tokenized-assets-by-30-jun-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.465Z"
+      "scraped_at": "2026-12-23T02:57:20.187Z"
     },
     {
       "id": "8bcb6e9f1a492a1eb090c698a60f685ebe85dd5a0a017f672eff7612033d0ff2",
       "title": "CoinMarketCalHOME: HOME Finance announces Automated Yield Portfolios - By 30 Jun 2027",
       "url": "https://www.tradingview.com/news/coinmarketcal:9f2d6d702094b:0-home-home-finance-announces-automated-yield-portfolios-by-30-jun-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.465Z"
+      "scraped_at": "2026-12-23T02:57:20.187Z"
+    },
+    {
+      "id": "a286b885ca4a5633f1f79664ce1444fb9cf6685c0f8fdd435755bc2721077245",
+      "title": "U.TodayCoinbase Accelerates Quantum Defense Plans for Bitcoin, Ethereum and Solana",
+      "url": "https://www.tradingview.com/news/u_today:b3693ecc5094b:0-coinbase-accelerates-quantum-defense-plans-for-bitcoin-ethereum-and-solana/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-23T02:57:20.187Z"
     },
     {
       "id": "734a98b04abdde0edb2c852998cc58618fcd2057e5638e87fb85f7f48d966212",
       "title": "Seeking AlphaWeekly ETF flows: Eight of 11 sectors record outflows; gold leads inflows",
       "url": "https://www.tradingview.com/news/seekingalpha:341e1cc64094b:0-weekly-etf-flows-eight-of-11-sectors-record-outflows-gold-leads-inflows/",
       "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.465Z"
+      "scraped_at": "2026-12-23T02:57:20.187Z"
     },
     {
-      "id": "4eb7c4fb1abc25e5e19083d15aeb68c3f144007d26bd6abee8d8dacf04a6a972",
-      "title": "BenzingaWhat You Need to Know ABout Bitcoin's New $41,000 to $51,000 Range",
-      "url": "https://www.tradingview.com/news/benzinga:b39f2ca38094b:0-what-you-need-to-know-about-bitcoin-s-new-41-000-to-51-000-range/",
+      "id": "46bbb57c6dc6911a4adabebb89a097edcbafce00addfeaa8134645ca7dab5762",
+      "title": "BloomingbitBitcoin Reclaims $46,000 After Rebounding $1,600 in Three Hours",
+      "url": "https://www.tradingview.com/news/bloomingbit:4cdd57620094b:0-bitcoin-reclaims-46-000-after-rebounding-1-600-in-three-hours/",
       "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.465Z"
+      "scraped_at": "2026-12-23T02:57:20.187Z"
     },
     {
-      "id": "5fd9f3a0275cd22146d78b4864d846cdd6f70d5c7f493c23cfb9a1e719b798fc",
-      "title": "Brave New CoinSign up to read this news",
-      "url": "https://www.tradingview.com/news/bravenewcoin:d82c75e50094b:0/",
+      "id": "eae32caee174f3582c30f4df381e29f36d98eeedcbaf7b9288228dd91d324b92",
+      "title": "BloomingbitVitalik Buterin Says Ethereum Could Enable Asset Management Without Exposing Links Between Accounts",
+      "url": "https://www.tradingview.com/news/bloomingbit:da94afb49094b:0-vitalik-buterin-says-ethereum-could-enable-asset-management-without-exposing-links-between-accounts/",
       "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.466Z"
-    },
-    {
-      "id": "80e6b35f21bcaea71c44040863b3cd7626c6f1f322c1e479d0d0c7528a3b0f77",
-      "title": "NewsBTCBitmax Plans to Sell Every Bitcoin It Owns. Why Is Its Stock Up 30%?",
-      "url": "https://www.tradingview.com/news/newsbtc:8065075e4094b:0-bitmax-plans-to-sell-every-bitcoin-it-owns-why-is-its-stock-up-30/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.466Z"
-    },
-    {
-      "id": "26598736395508609454dbfb39528e4950bbb9c26147c4869ec328c312187c2e",
-      "title": "BenzingaDogecoin Crosses 421M Transactions but Network Activity Down 54%",
-      "url": "https://www.tradingview.com/news/benzinga:e85a064c3094b:0-dogecoin-crosses-421m-transactions-but-network-activity-down-54/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.466Z"
-    },
-    {
-      "id": "def4daa30332bc6fdfc740564005befd06358867a2b75f5b38811c4423249226",
-      "title": "U.Today'Noise and Speculation': Mark Dow Turns Coinbase CEO's Words Against Bitcoin",
-      "url": "https://www.tradingview.com/news/u_today:cb1e269cb094b:0-noise-and-speculation-mark-dow-turns-coinbase-ceo-s-words-against-bitcoin/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.466Z"
-    },
-    {
-      "id": "92c31d5ae24706aab5897ef33103b8644d4375dbf4cc9b00513af6792f8c3f75",
-      "title": "CointelegraphVanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "url": "https://www.tradingview.com/news/cointelegraph:cfeb46b8d094b:0-vaneck-joins-race-for-stablecoin-reserves-ahead-of-genius-act-rollout/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.466Z"
-    },
-    {
-      "id": "9876d253fd44a24eea413bede26b7605b174144630d16fc07dda89cd7c84d703",
-      "title": "BenzingaCoinbase CEO Says Most Tokens Were 'Noise': XRP Could Benefit From That",
-      "url": "https://www.tradingview.com/news/benzinga:b272ff03c094b:0-coinbase-ceo-says-most-tokens-were-noise-xrp-could-benefit-from-that/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.466Z"
-    },
-    {
-      "id": "6bbbc22302caf4900f7ca6fd8cacfbdb24fcb3e43259cc1a5fe97d49b5b97b40",
-      "title": "Brave New CoinSign up to read this news",
-      "url": "https://www.tradingview.com/news/bravenewcoin:db32071fc094b:0/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.466Z"
-    },
-    {
-      "id": "0c8cb0b48a43f17480fdeaa400ca764d8f112eaa564e682c77a4537f0d0374e3",
-      "title": "NewsBTCBitcoin Price Could Drop Below $40,000. Sunday May Decide It",
-      "url": "https://www.tradingview.com/news/newsbtc:c5a270f79094b:0-bitcoin-price-could-drop-below-40-000-sunday-may-decide-it/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-22T22:29:39.466Z"
+      "scraped_at": "2026-12-23T02:57:20.187Z"
     }
   ]
 }
