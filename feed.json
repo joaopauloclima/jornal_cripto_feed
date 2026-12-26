@@ -1,118 +1,111 @@
 {
-  "generated_at": "2026-12-26T15:55:27.931Z",
-  "total": 16,
+  "generated_at": "2026-12-26T19:59:26.357Z",
+  "total": 15,
   "items": [
+    {
+      "id": "e32a670066286cff5103731e290e7afeaacef1d40380759fdce79b548f10cbaf",
+      "title": "The BlockNorth Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "url": "https://www.tradingview.com/news/the_block:a5a638c27094b:0-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T19:59:26.353Z"
+    },
+    {
+      "id": "0e752cf903a8b2986210f931dfcd1d371c6da7c235a2c7bbb237c27bd168cc47",
+      "title": "BenzingaBitcoin Bull Michael Saylor Says People Fail Not Because of Bad Ideas, but Because They Chase ‘Good’ Ones Instead of Doing This",
+      "url": "https://www.tradingview.com/news/benzinga:14d4c8e14094b:0-bitcoin-bull-michael-saylor-says-people-fail-not-because-of-bad-ideas-but-because-they-chase-good-ones-instead-of-doing-this/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T19:59:26.353Z"
+    },
+    {
+      "id": "d24e036798a4f2b8fb5c784e2ccad9f941afb4f0d2a705b519ad31708de2feed",
+      "title": "NewsBTCXRP Burn Proposal Can’t Stop Ripple’s Next 1 Billion XRP Unlock",
+      "url": "https://www.tradingview.com/news/newsbtc:db7b7f562094b:0-xrp-burn-proposal-can-t-stop-ripple-s-next-1-billion-xrp-unlock/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T19:59:26.353Z"
+    },
+    {
+      "id": "783268d0d610dbaedae68818490aae0e793a12fa3095d8f6ca3a2d0f07a6092b",
+      "title": "U.Today'Nothing Ever Happens': BTC Creator Satoshi Nakamoto's Odds Hit 99% on Polymarket",
+      "url": "https://www.tradingview.com/news/u_today:70d36b91b094b:0-nothing-ever-happens-btc-creator-satoshi-nakamoto-s-odds-hit-99-on-polymarket/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T19:59:26.353Z"
+    },
     {
       "id": "b09f12b25f1fef6373839332eb13d3f3f4c749bc91c81387d22e25d26e6b3b5e",
       "title": "NewsBTCMid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93",
       "url": "https://www.tradingview.com/news/newsbtc:294a399a9094b:0-mid-sized-bitcoin-whales-are-down-just-2-btc-misses-a-50k-close-by-93/",
       "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
+      "scraped_at": "2026-12-26T19:59:26.353Z"
+    },
+    {
+      "id": "589ad9701d168f7b9236c3af9780208eec10c42c03a7a46caff88f514809a622",
+      "title": "U.Today'Weird': XRP Community Reacts to Proposed Amendment to Burn Ripple Escrow",
+      "url": "https://www.tradingview.com/news/u_today:9a434dfcb094b:0-weird-xrp-community-reacts-to-proposed-amendment-to-burn-ripple-escrow/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T19:59:26.353Z"
+    },
+    {
+      "id": "3363a018ff0d4d3545c74f7ba1b40c35385aafa694735766ae709eb3baf3670e",
+      "title": "U.TodayAnother December in the Red for DOGE: Dogecoin’s Christmas Rally Fails to Save This December",
+      "url": "https://www.tradingview.com/news/u_today:42598e945094b:0-another-december-in-the-red-for-doge-dogecoin-s-christmas-rally-fails-to-save-this-december/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T19:59:26.353Z"
     },
     {
       "id": "802537bb47804e2412ade723ba311aa6d6fdfa094f3570808cac3869f280aac1",
       "title": "CoinMarketCalXRP: Ripple and the XRPL Foundation plan a post-quantum signature proposal - Q1 2027",
       "url": "https://www.tradingview.com/news/coinmarketcal:c80f5dee3094b:0-xrp-ripple-and-the-xrpl-foundation-plan-a-post-quantum-signature-proposal-q1-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
+      "scraped_at": "2026-12-26T19:59:26.353Z"
     },
     {
       "id": "a26a88f596aa0eaaad9a5d152dc9ad616a022f4889fb4729fe12215bc9f4dc92",
       "title": "CoinMarketCalFluid: DEX v2 is set for full launch - Q1 2027",
       "url": "https://www.tradingview.com/news/coinmarketcal:09f22c9ed094b:0-fluid-dex-v2-is-set-for-full-launch-q1-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
+      "scraped_at": "2026-12-26T19:59:26.354Z"
     },
     {
       "id": "155a35e05e548fb4e2ba41364e904d67e91d097ac44ef50e1800b2285ac2e92f",
       "title": "CoinMarketCalADI: Supply unlock releases at least 4.44 million tokens - Jan 2027",
       "url": "https://www.tradingview.com/news/coinmarketcal:48ab69213094b:0-adi-supply-unlock-releases-at-least-4-44-million-tokens-jan-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
+      "scraped_at": "2026-12-26T19:59:26.354Z"
+    },
+    {
+      "id": "314005f9e78a654c3375848279a8dfa5337d9cfa4656b26160ad9737a38ee87e",
+      "title": "BenzingaTom Lee's BitMine Hits Its 5% Ethereum Target: Who Will Buy ETH In 2027?",
+      "url": "https://www.tradingview.com/news/benzinga:fac4a585d094b:0-tom-lee-s-bitmine-hits-its-5-ethereum-target-who-will-buy-eth-in-2027/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T19:59:26.354Z"
     },
     {
       "id": "ff41ce8c806d7861bec0c3c4dd16fdab34a5d6b965862eb8f0a989ceb6bbf99b",
       "title": "U.TodayDogecoin’s Golden Cross Appears Under $0.05, Santa Rally or Bull Trap?",
       "url": "https://www.tradingview.com/news/u_today:432f2fd4b094b:0-dogecoin-s-golden-cross-appears-under-0-05-santa-rally-or-bull-trap/",
       "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
+      "scraped_at": "2026-12-26T19:59:26.354Z"
+    },
+    {
+      "id": "5c0bbbe6941ae66baa012933d3650086e831c1690c8bca3a56ae76d2add044d0",
+      "title": "BloomingbitBybit Freezes $604,095 Tied to Coinbase Hack",
+      "url": "https://www.tradingview.com/news/bloomingbit:ec0a9d823094b:0-bybit-freezes-604-095-tied-to-coinbase-hack/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T19:59:26.354Z"
+    },
+    {
+      "id": "cde144faab43012c653c99d7a3393cb6b684b2de97c0d3ac3079acb6f5fe72bf",
+      "title": "BloomingbitBitcoin to Lag Gold Again Next Year, With Fair Value at $32,000: McGlone",
+      "url": "https://www.tradingview.com/news/bloomingbit:74ed906bd094b:0-bitcoin-to-lag-gold-again-next-year-with-fair-value-at-32-000-mcglone/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T19:59:26.354Z"
     },
     {
       "id": "a322899c668e789080679dfe5a8d96145c943dc24981f5752b5f90efefaa9efa",
       "title": "BeincryptoXRP Open Interest Surges $80 Million. Is a Price Rally Coming?",
       "url": "https://www.tradingview.com/news/beincrypto:676a5a34c094b:0-xrp-open-interest-surges-80-million-is-a-price-rally-coming/",
       "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
-    },
-    {
-      "id": "01d20177588a9f78d8ebb26ffe7930648008a7523e35b58996c4eace5d6bc2e3",
-      "title": "CoinpediaBitcoin Rally Faces Weak Spot Demand Despite $50K Recovery",
-      "url": "https://www.tradingview.com/news/coinpedia:1d6f28d51094b:0-bitcoin-rally-faces-weak-spot-demand-despite-50k-recovery/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
-    },
-    {
-      "id": "155384ca82b676c2ab9e136b76219174aa0587bdeab18dd8c44f192d52ff0881",
-      "title": "U.TodayCoinbase Burns 666 SHIB: Strange Number Catches Community Attention",
-      "url": "https://www.tradingview.com/news/u_today:f7f0e11a7094b:0-coinbase-burns-666-shib-strange-number-catches-community-attention/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
-    },
-    {
-      "id": "6d1b7633d5989b3eef874034263cda377f7c7fe61b70d8ab2f6a7d6c0478b09c",
-      "title": "TradingViewKey facts: Bitcoin China proposes mining curb expansion; ETFs draw $281.7M; Strategy adds 1,500 BTC",
-      "url": "https://www.tradingview.com/news/tradingview:d6bfe0fc79672:0-key-facts-bitcoin-china-proposes-mining-curb-expansion-etfs-draw-281-7m-strategy-adds-1-500-btc/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
-    },
-    {
-      "id": "acffe96a3885f88e3ccd5a11939f9957904e1bfef02708886681073592d9dcc8",
-      "title": "TradingViewKey facts: Cardano releases node 12 pre-release for Preview; Protocol 12 live on two networks",
-      "url": "https://www.tradingview.com/news/tradingview:676f91abe6bdd:0-key-facts-cardano-releases-node-12-pre-release-for-preview-protocol-12-live-on-two-networks/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
-    },
-    {
-      "id": "b6e029f4a97a79c1cbcaa950f4a5c3ecba0993c4cb6e9401a1e78e4542f10624",
-      "title": "TradingViewKey facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading",
-      "url": "https://www.tradingview.com/news/tradingview:75ba4a9b9e36b:0-key-facts-ethereum-bitmine-stakes-about-85-sbi-selects-it-sberbank-launches-ether-trading/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
-    },
-    {
-      "id": "bdea30fafe29046ed96722dece2a6ff2294593aed79fc69a99b9a9a23a9c7261",
-      "title": "TradingViewKey facts: Lido DAO validators exit after breach; DAO seeks Launchnodes reimbursement",
-      "url": "https://www.tradingview.com/news/tradingview:1b2b068ef65fe:0-key-facts-lido-dao-validators-exit-after-breach-dao-seeks-launchnodes-reimbursement/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
-    },
-    {
-      "id": "bd2ad32e112c8b3640865ab303fcb463e6827e009df76e32802b841d654f09c4",
-      "title": "TradingViewKey facts: NEAR expands private inference; Gateway reaches three tools in 2026",
-      "url": "https://www.tradingview.com/news/tradingview:0701d8d959324:0-key-facts-near-expands-private-inference-gateway-reaches-three-tools-in-2026/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
-    },
-    {
-      "id": "e52ee10ab6ee7719c03bcb6227ce45fbcd6dfec33475191e413467f1a5de0372",
-      "title": "TradingViewKey facts: Solana Samani sells SOL; sends it to FalconX; post-quantum mainnet due 2027",
-      "url": "https://www.tradingview.com/news/tradingview:35786bae0bf26:0-key-facts-solana-samani-sells-sol-sends-it-to-falconx-post-quantum-mainnet-due-2027/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
-    },
-    {
-      "id": "1d99fa8c8cee0ecbcca0c35aaddbd6cc445806e908459a52d4234f3d37e6a4af",
-      "title": "TradingViewKey facts: Tether's VAT break conditionally approved; Tether and Circle meet Thai regulators",
-      "url": "https://www.tradingview.com/news/tradingview:21968e95e7d27:0-key-facts-tether-s-vat-break-conditionally-approved-tether-and-circle-meet-thai-regulators/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
-    },
-    {
-      "id": "737ba0ff5108e463a8146b4129121a51630c8e2b69c7fe9603deeb471f306c20",
-      "title": "TradingViewKey facts: XRP escrow burn proposed; migration shifts to 2027; 365-millisecond closes shown",
-      "url": "https://www.tradingview.com/news/tradingview:b2cb13746f9de:0-key-facts-xrp-escrow-burn-proposed-migration-shifts-to-2027-365-millisecond-closes-shown/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-26T15:55:27.928Z"
+      "scraped_at": "2026-12-26T19:59:26.354Z"
     }
   ]
 }
