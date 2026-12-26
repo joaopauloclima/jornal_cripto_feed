@@ -1,111 +1,118 @@
 {
-  "generated_at": "2026-12-25T22:12:03.390Z",
-  "total": 15,
+  "generated_at": "2026-12-26T02:39:35.178Z",
+  "total": 16,
   "items": [
+    {
+      "id": "00fcb8045f95eb72ef5250f34b90f22eb04fe511dd94a83b948c2dbd09613241",
+      "title": "Binance NewsKyle Samani Sells 170,489 SOL, Bringing Sales to 1.73 Million in Less Than a Month",
+      "url": "https://www.tradingview.com/news/binance_news:5ac3c6191094b:0-kyle-samani-sells-170-489-sol-bringing-sales-to-1-73-million-in-less-than-a-month/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
+    {
+      "id": "898e79f6914060f873204cbdd4f6e0dba0b2398cdc073f0aac5c1c42e52ad0d5",
+      "title": "Binance NewsSemiAnalysis: Top 10% of Users Account for 58% of Token Spending",
+      "url": "https://www.tradingview.com/news/binance_news:2216426d5094b:0-semianalysis-top-10-of-users-account-for-58-of-token-spending/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
+    {
+      "id": "ae52608a353d4589ece237d2193d864148daba2929b00f4a5314f32e1c90f5d1",
+      "title": "Binance News10x Research Sees Bullish Signal in Ethereum Trend Model, but Reversal Awaits Key Price Level",
+      "url": "https://www.tradingview.com/news/binance_news:09311c6e0094b:0-10x-research-sees-bullish-signal-in-ethereum-trend-model-but-reversal-awaits-key-price-level/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
+    {
+      "id": "21a9b95dc9335afe056231e9abb483e7f07a6a6b4dbd7283f81a640990b44384",
+      "title": "Binance NewsKyle Samani Transfers 170,489 SOL to FalconX Again",
+      "url": "https://www.tradingview.com/news/binance_news:8a3c7b8c2094b:0-kyle-samani-transfers-170-489-sol-to-falconx-again/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
+    {
+      "id": "5aab581b11360946eb3c50af3245fb6744e04c45a3cb7c5726918e01ccec65f1",
+      "title": "Binance NewsTether and Circle Discuss Stablecoin Rules With Thai Regulators as Wallet Transfer Limits Ease",
+      "url": "https://www.tradingview.com/news/binance_news:fae1f486f094b:0-tether-and-circle-discuss-stablecoin-rules-with-thai-regulators-as-wallet-transfer-limits-ease/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
+    {
+      "id": "75bdd55311e5af52630579bc888ca5f6dd8a67f91bf115025008ffda96448d65",
+      "title": "Binance NewsMore Than 167,300 BTC Remain in Taproot UTXOs, With Hyperunit the Largest Holder",
+      "url": "https://www.tradingview.com/news/binance_news:c7c408c71094b:0-more-than-167-300-btc-remain-in-taproot-utxos-with-hyperunit-the-largest-holder/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
+    {
+      "id": "2d140611d88033204be2df6a68b91618444077af487521482182650cac618d54",
+      "title": "Binance NewsBNB Chain Tests Quantum-Resistant Transfers on BSC Testnet",
+      "url": "https://www.tradingview.com/news/binance_news:cd60a9fd5094b:0-bnb-chain-tests-quantum-resistant-transfers-on-bsc-testnet/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
+    {
+      "id": "e58a824117901bc34874620835be74410337d3ab5a0bce904fa9a67143b8ee16",
+      "title": "Binance NewsLooputo Keeper Private Key Stolen; 301.786 WETH Taken, With Losses Estimated at $438,000",
+      "url": "https://www.tradingview.com/news/binance_news:558496f88094b:0-looputo-keeper-private-key-stolen-301-786-weth-taken-with-losses-estimated-at-438-000/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
+    {
+      "id": "68edfedc8ade2f25b3ee15dd1a1dc74d798d274d2366ec1410673acdf2d88da1",
+      "title": "Binance NewsLuminite Finds FSwap Bridge Vulnerability and Suspends Cross-Chain Swaps",
+      "url": "https://www.tradingview.com/news/binance_news:dc6a241f2094b:0-luminite-finds-fswap-bridge-vulnerability-and-suspends-cross-chain-swaps/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
+    {
+      "id": "ed39eca7629abcb4384117ff2bf82adc9866695297f75745b23747a9a62ed3ce",
+      "title": "Binance NewszkLink Nova Network to Shut Down on January 25, 2027; Withdrawals Remain Available Before Closure",
+      "url": "https://www.tradingview.com/news/binance_news:3236eb830094b:0-zklink-nova-network-to-shut-down-on-january-25-2027-withdrawals-remain-available-before-closure/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
+    {
+      "id": "7412840c34735d906fe6f868d5460b930c16b5ad434e4aa702ac9ff867c4a81b",
+      "title": "99BitcoinsGUNZ blockchain still halted a day after Gunzilla cyberattack, but Off The Grid is back",
+      "url": "https://www.tradingview.com/news/99Bitcoins:4eba40d3c094b:0-gunz-blockchain-still-halted-a-day-after-gunzilla-cyberattack-but-off-the-grid-is-back/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-26T02:39:35.175Z"
+    },
     {
       "id": "7b3074c3c150b76449d18be0b3383782bb6d6389df8a271f26ad53dd69cccdaa",
       "title": "CointelegraphLido operator Launchnodes to exit Ethereum validators following security breach",
       "url": "https://www.tradingview.com/news/cointelegraph:39d7a5d8a094b:0-lido-operator-launchnodes-to-exit-ethereum-validators-following-security-breach/",
       "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.386Z"
+      "scraped_at": "2026-12-26T02:39:35.175Z"
     },
     {
       "id": "4ca8aea5d2fa9b609f2c579c633c0424a8eb405cdf2c848d9571c04309322fae",
       "title": "CoinMarketCalSolana: Post-quantum mainnet launches - Feb 2027",
       "url": "https://www.tradingview.com/news/coinmarketcal:36c3c5a74094b:0-solana-post-quantum-mainnet-launches-feb-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.386Z"
+      "scraped_at": "2026-12-26T02:39:35.175Z"
     },
     {
       "id": "b0c4ff36354c6ab824ec3f7e6fd187748c8e568432c292000fe96ad68a4c7b18",
       "title": "BenzingaXRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027",
       "url": "https://www.tradingview.com/news/benzinga:d59a4ccef094b:0-xrp-dogecoin-crashed-58-in-2026-what-to-watch-for-in-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.386Z"
+      "scraped_at": "2026-12-26T02:39:35.175Z"
     },
     {
-      "id": "3e51ee9c5a4f4c8dc4c4d1042a29494c8550bc72422c1c171979f1d4e7cfb1f3",
-      "title": "The BlockCrypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-      "url": "https://www.tradingview.com/news/the_block:2ee3530b4094b:0-crypto-s-12-biggest-stories-of-2026-from-bitcoin-s-bear-market-to-strategy-s-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack/",
+      "id": "5eb0c9b2dc96dfc5da84014044e9984f980caccfffe05d7dfaf00430c1607ff0",
+      "title": "Binance NewsRussia’s Upper House Approves Bill Imposing Up to Five Years in Prison for Organized Unregistered Mining",
+      "url": "https://www.tradingview.com/news/binance_news:232ccaf33094b:0-russia-s-upper-house-approves-bill-imposing-up-to-five-years-in-prison-for-organized-unregistered-mining/",
       "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.386Z"
+      "scraped_at": "2026-12-26T02:39:35.175Z"
     },
     {
-      "id": "6e49e76797d3722fa590e110ce96009ac554d4775418cb71cf25f5b67dfb8c08",
-      "title": "BloomingbitStudy Says 27% of Bitcoin Vulnerable to Quantum Attacks Could Be Secured Without Moving Long-Term Holdings",
-      "url": "https://www.tradingview.com/news/bloomingbit:dd2b53b25094b:0-study-says-27-of-bitcoin-vulnerable-to-quantum-attacks-could-be-secured-without-moving-long-term-holdings/",
+      "id": "1c6312bc4086ec66b10b5d8e47c463da6c42a3d0a0637a058d9b560e1cc488ad",
+      "title": "BloomingbitBitcoin ETF Outflows, Prediction Market Boom Among Five Crypto Shifts for 2026",
+      "url": "https://www.tradingview.com/news/bloomingbit:abdf88050094b:0-bitcoin-etf-outflows-prediction-market-boom-among-five-crypto-shifts-for-2026/",
       "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.386Z"
-    },
-    {
-      "id": "e32781f9e6553437786115657563490f0fd4f69fa742d64a41c4fdf35b0dd142",
-      "title": "TCoinMarketCalTacit Token: Tacit launches Tide Pools - 25 Dec 2026",
-      "url": "https://www.tradingview.com/news/coinmarketcal:892a7dbe1094b:0-tacit-token-tacit-launches-tide-pools-25-dec-2026/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.386Z"
-    },
-    {
-      "id": "998acca247df86383ed43a7b225347d4ade9ca20d6d710b68fd947c0217d5ee6",
-      "title": "CoinMarketCalTezos: Tezos X begins rolling out atomic transactions across apps - 25 Dec 2026",
-      "url": "https://www.tradingview.com/news/coinmarketcal:4f440b2eb094b:0-tezos-tezos-x-begins-rolling-out-atomic-transactions-across-apps-25-dec-2026/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.386Z"
-    },
-    {
-      "id": "fc40e47032b3b436144f7325f5bf32440fd7edbfc1a2f918a1e7e836cd252728",
-      "title": "CoinMarketCalADI: Token unlock releases at least 4.44 million tokens - Dec 2027",
-      "url": "https://www.tradingview.com/news/coinmarketcal:170f7ec18094b:0-adi-token-unlock-releases-at-least-4-44-million-tokens-dec-2027/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.386Z"
-    },
-    {
-      "id": "a124e5e72016a00d0bc5829634a05be5defa67b4d9b504e08b2edf8cc9b89d7c",
-      "title": "BloomingbitBloomberg Analyst Keeps $10,000 Bitcoin Forecast Despite Rebound to $50,000",
-      "url": "https://www.tradingview.com/news/bloomingbit:072de2107094b:0-bloomberg-analyst-keeps-10-000-bitcoin-forecast-despite-rebound-to-50-000/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.386Z"
-    },
-    {
-      "id": "d6907c8073eef767e1cad9bc23c3c1420fac388925cff6ee0fce48a1d0da90e6",
-      "title": "Finance MagnatesSBI to Open Its Yen Stablecoin to External Wallet Transfers",
-      "url": "https://www.tradingview.com/news/financemagnates:838f6528f094b:0-sbi-to-open-its-yen-stablecoin-to-external-wallet-transfers/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.388Z"
-    },
-    {
-      "id": "f8de0da86719f30c2cea2c87aa2b7408403b00412858bd84a157246343ba0423",
-      "title": "U.TodayHyperliquid (HYPE) Users May Soon Trade Kraken, Kalshi and Stripe Without an IPO",
-      "url": "https://www.tradingview.com/news/u_today:23d0708f3094b:0-hyperliquid-hype-users-may-soon-trade-kraken-kalshi-and-stripe-without-an-ipo/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.388Z"
-    },
-    {
-      "id": "2d71d8ba3d26dc3567c80f256d04f81498c851fe00d2d4febeafb73d334dcfc1",
-      "title": "U.TodayShiba Inu Sees 384% Burn Rate Surge on Christmas Day",
-      "url": "https://www.tradingview.com/news/u_today:65a233d73094b:0-shiba-inu-sees-384-burn-rate-surge-on-christmas-day/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.388Z"
-    },
-    {
-      "id": "2ff10a93c05de9e965e50561bae0d0ee0d729cf0dd79a1e1d0172b45ffe06eaa",
-      "title": "BloomingbitBitcoin Regains $50,000 After Two Weeks, but Glassnode Says Fresh Low Risk Remains",
-      "url": "https://www.tradingview.com/news/bloomingbit:43f464aea094b:0-bitcoin-regains-50-000-after-two-weeks-but-glassnode-says-fresh-low-risk-remains/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.388Z"
-    },
-    {
-      "id": "f2783f2095996e0dc13f685c0ee7fea98a9535cb2e40e05548a5121370f8c8a5",
-      "title": "99BitcoinsUK crypto exchanges need customers’ tax details by December 31 under HMRC rules",
-      "url": "https://www.tradingview.com/news/99Bitcoins:8701da4d8094b:0-uk-crypto-exchanges-need-customers-tax-details-by-december-31-under-hmrc-rules/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.388Z"
-    },
-    {
-      "id": "45f16c1c64f368335f300ce62da8da96f857053891c48c07f58a0beb247a3bca",
-      "title": "99BitcoinsXRP Ledger Foundation targets early-2027 vote on post-quantum signatures",
-      "url": "https://www.tradingview.com/news/99Bitcoins:f0542db99094b:0-xrp-ledger-foundation-targets-early-2027-vote-on-post-quantum-signatures/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-25T22:12:03.388Z"
+      "scraped_at": "2026-12-26T02:39:35.175Z"
     }
   ]
 }
