@@ -1,118 +1,111 @@
 {
-  "generated_at": "2026-12-27T16:53:54.250Z",
-  "total": 16,
+  "generated_at": "2026-12-27T21:19:02.743Z",
+  "total": 15,
   "items": [
+    {
+      "id": "f8ff5e59baf54e2ee5a26a549850c492da9f65e41b2f4fce03673f3ca2587871",
+      "title": "99BitcoinsAntarctic Wallet plans reopening within 24 hours after hack drained about 1,565 ETH",
+      "url": "https://www.tradingview.com/news/99Bitcoins:bce4c8485094b:0-antarctic-wallet-plans-reopening-within-24-hours-after-hack-drained-about-1-565-eth/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-27T21:19:02.740Z"
+    },
+    {
+      "id": "43ffedda41f5cbd08d569e0c4cd2fa67a754211729e04c82abb1ea5fb4be9f8d",
+      "title": "NewsBTCXRP Deposits on Binance Jump From 5 to Over 11,000. Can You Trust the Count?",
+      "url": "https://www.tradingview.com/news/newsbtc:fd57d6a27094b:0-xrp-deposits-on-binance-jump-from-5-to-over-11-000-can-you-trust-the-count/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-27T21:19:02.740Z"
+    },
+    {
+      "id": "264883070829338783259ce0266213b7c43e145c8d8a132c532686c95093bc70",
+      "title": "The BlockBitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "url": "https://www.tradingview.com/news/the_block:7d6759f26094b:0-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcash-s-fund-takes-the-crown/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-27T21:19:02.740Z"
+    },
+    {
+      "id": "c75e33829b0d6739f875f433123d6040cc268d3c18d18c1d0e8fcef311fc4140",
+      "title": "NewsBTCTRON Has 91 Billion USDT. Why Can’t Traders Touch $2.32 Billion of It?",
+      "url": "https://www.tradingview.com/news/newsbtc:b91d2b131094b:0-tron-has-91-billion-usdt-why-can-t-traders-touch-2-32-billion-of-it/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-27T21:19:02.740Z"
+    },
+    {
+      "id": "4e8c565cdf4d0aacb5545dde10fe1c837f6022b1602281473a312131dd8e1726",
+      "title": "NewsBTCHYPE Price Gains 4.6% While Hyperliquid Burns 51% Fewer Coins a Day",
+      "url": "https://www.tradingview.com/news/newsbtc:d25349e25094b:0-hype-price-gains-4-6-while-hyperliquid-burns-51-fewer-coins-a-day/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-27T21:19:02.740Z"
+    },
+    {
+      "id": "c88b685199e0cc9075bec5ec705fb6bfc78189a70a41994172ea2ab9468cd37b",
+      "title": "NewsBTCBitfinex Has $7.35 Million in LEO Waiting to Burn. What’s Taking So Long?",
+      "url": "https://www.tradingview.com/news/newsbtc:a1986070a094b:0-bitfinex-has-7-35-million-in-leo-waiting-to-burn-what-s-taking-so-long/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-27T21:19:02.740Z"
+    },
+    {
+      "id": "84106b151a52144a75b9864557bdf07219f53335a8a6bb1ee91030fa22f70edb",
+      "title": "NewsBTCSolana Price Reclaims $60. Longs Still Take 70% of Liquidations",
+      "url": "https://www.tradingview.com/news/newsbtc:92a219ac1094b:0-solana-price-reclaims-60-longs-still-take-70-of-liquidations/",
+      "source": "tradingview",
+      "scraped_at": "2026-12-27T21:19:02.740Z"
+    },
     {
       "id": "ff05d982fd615b2e92d87fcc9fdb443568b4b313cd42feb10f228e830cf05ef4",
       "title": "NewsBTCZcash Price Soars 18% in a Week. Privacy Pools Add Just 31 ZEC",
       "url": "https://www.tradingview.com/news/newsbtc:06ac514e9094b:0-zcash-price-soars-18-in-a-week-privacy-pools-add-just-31-zec/",
       "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
+      "scraped_at": "2026-12-27T21:19:02.740Z"
     },
     {
       "id": "b45fb62895c25de6aacf67cf233438366c5c6bedb3a7b5b832d289f2f3df670c",
       "title": "U.TodayFour Days Left for XRP Cleanup Upgrade as Expectations Remain for 2027",
       "url": "https://www.tradingview.com/news/u_today:ec8e00613094b:0-four-days-left-for-xrp-cleanup-upgrade-as-expectations-remain-for-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
+      "scraped_at": "2026-12-27T21:19:02.740Z"
     },
     {
       "id": "9ab8684613c37d5573c59d13771d675b29a085d9f849783415fe4e2884bd4a2b",
       "title": "PCoinMarketCalPredict.fun: Predict Protocol begins rolling out - 04 Jan 2027",
       "url": "https://www.tradingview.com/news/coinmarketcal:01502712d094b:0-predict-fun-predict-protocol-begins-rolling-out-04-jan-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
+      "scraped_at": "2026-12-27T21:19:02.740Z"
     },
     {
       "id": "09d13d7417658de858766f75398d34f56eac748f5d4283b97365ed362bccc413",
       "title": "NewsBTCBitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
       "url": "https://www.tradingview.com/news/newsbtc:452a2adf8094b:0-bitcoin-made-482-on-10-000-in-a-week-ethereum-made-just-99/",
       "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
+      "scraped_at": "2026-12-27T21:19:02.740Z"
     },
     {
       "id": "f89193030bb049e30a92b438da36e244dbde0ce7047095139ef5be6131234fee",
       "title": "U.TodayShiba Inu (SHIB) Averages 31% Gain in First Quarter, but There's a Catch for 2027",
       "url": "https://www.tradingview.com/news/u_today:24cffb299094b:0-shiba-inu-shib-averages-31-gain-in-first-quarter-but-there-s-a-catch-for-2027/",
       "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
+      "scraped_at": "2026-12-27T21:19:02.740Z"
     },
     {
       "id": "b9bc005015aaf816d08275792e519706e03c02bb7115ca3565fde4a289e883f9",
       "title": "U.TodayShiba Inu’s Shibarium Year-End Update Adds Gaming Changes for SHIB Community",
       "url": "https://www.tradingview.com/news/u_today:2f45654dc094b:0-shiba-inu-s-shibarium-year-end-update-adds-gaming-changes-for-shib-community/",
       "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
+      "scraped_at": "2026-12-27T21:19:02.740Z"
     },
     {
       "id": "607ba6fa7230257c4f553a3f08c6a25c67f9e10807ae6c2c6354b0f724ecbbf6",
       "title": "BenzingaBitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto",
       "url": "https://www.tradingview.com/news/benzinga:16d173d3b094b:0-bitcoin-s-10-million-dream-meets-a-nearly-50-drop-crypto-rally-loses-momentum-and-more-this-week-in-crypto/",
       "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
+      "scraped_at": "2026-12-27T21:19:02.740Z"
     },
     {
       "id": "88db283071dd2db7eb0f29d2e5e31d318693f90713664051951a2dde41ef7916",
       "title": "U.TodayRipple’s David Schwartz Built His Own XRP Ledger Server, Now It Handles 32,000 Messages a Second",
       "url": "https://www.tradingview.com/news/u_today:b9e598fa7094b:0-ripple-s-david-schwartz-built-his-own-xrp-ledger-server-now-it-handles-32-000-messages-a-second/",
       "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
-    },
-    {
-      "id": "67080df8e9a4c26b43ebf322a3185574e5c443ac48ed94040911c5979b090e48",
-      "title": "U.TodayBitcoin on Cusp of 50% January Rally? Analyst Spots Familiar Pattern",
-      "url": "https://www.tradingview.com/news/u_today:031d44815094b:0-bitcoin-on-cusp-of-50-january-rally-analyst-spots-familiar-pattern/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
-    },
-    {
-      "id": "22b9fe24ada65dd66c728727c5bc46d380ee379aded8e311beec36aaef5492a8",
-      "title": "NewsBTCDogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE",
-      "url": "https://www.tradingview.com/news/newsbtc:8e14f59b8094b:0-dogecoin-price-falls-below-0-05-85-of-payments-moved-under-1-doge/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
-    },
-    {
-      "id": "2020acb5457f84c4e3b184dc0f634c972552acafe9889faf2a20675c4f48ca3e",
-      "title": "NewsBTCXRP Price Closes Above $0.80 Again on 72% Less Spot Volume",
-      "url": "https://www.tradingview.com/news/newsbtc:06be3f53b094b:0-xrp-price-closes-above-0-80-again-on-72-less-spot-volume/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
-    },
-    {
-      "id": "04efab716acd7c1cfe7a1b60c6bee1c68eea765968d5d46e55449311a3006c92",
-      "title": "StocktwitsBitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money",
-      "url": "https://www.tradingview.com/news/stocktwits:a1c855d32094b:0-bitcoin-was-a-smoother-ride-than-chip-stocks-for-nearly-half-of-2026-but-chips-made-the-money/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
-    },
-    {
-      "id": "083e22e528cbef83f8db6513a3638bd76d68e40fab384970fb95288eeba0ec52",
-      "title": "TradingViewKey facts: Bitcoin Strategy buys 1,500 BTC; Bitmax plans sale; ETFs gain $281.7 million",
-      "url": "https://www.tradingview.com/news/tradingview:93f4899bc0690:0-key-facts-bitcoin-strategy-buys-1-500-btc-bitmax-plans-sale-etfs-gain-281-7-million/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
-    },
-    {
-      "id": "243eed1ec00376c92c3dda47485b53dbae64fce32a5c7d96a6cb5b40aad1a89b",
-      "title": "TradingViewKey facts: Ethereum: BitMine buys 6,548 ETH, ends 76-week streak; Launchnodes starts precautionary validator exits; outage costs may reach 320–340 ETH if validators stay offline",
-      "url": "https://www.tradingview.com/news/tradingview:5a4081be610f5:0-key-facts-ethereum-bitmine-buys-6-548-eth-ends-76-week-streak-launchnodes-starts-precautionary-validator-exits-outage-costs-may-reach-320-340-eth-if-validators-stay-offline/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
-    },
-    {
-      "id": "d1529c1576ab4ddc4786a8fe3f4955af4eb4dbf2abc0080ecda341cc80d414b5",
-      "title": "TradingViewKey facts: Solana users may face transfer delays; Norby sets $25B stablecoin goal for 2027",
-      "url": "https://www.tradingview.com/news/tradingview:2355bfa523349:0-key-facts-solana-users-may-face-transfer-delays-norby-sets-25b-stablecoin-goal-for-2027/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
-    },
-    {
-      "id": "e0669ec6cd90ff2c6eb6a290c3efefef59774474013084705a7e316d86057b94",
-      "title": "TradingViewKey facts: XRP Ripple plans proposal; ETFs' December outflows peak; Ripple's 1B unlock due",
-      "url": "https://www.tradingview.com/news/tradingview:71333f81431fc:0-key-facts-xrp-ripple-plans-proposal-etfs-december-outflows-peak-ripple-s-1b-unlock-due/",
-      "source": "tradingview",
-      "scraped_at": "2026-12-27T16:53:54.245Z"
+      "scraped_at": "2026-12-27T21:19:02.740Z"
     }
   ]
 }
